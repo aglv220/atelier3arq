@@ -1,0 +1,449 @@
+/****************************************
+#########################################
+ESTILOS GLOBALES DE LA WEB - VERSIÓN 1.0
+#########################################
+****************************************/
+
+/****************************************
+========COMPONENTES HTML - ESTILOS=======
+****************************************/
+
+html {
+  font-family: "Montserrat";
+  overflow-x: hidden;
+}
+
+body {
+  margin: auto;
+}
+
+/****************************************
+========HEADER TOP BAR - ESTILOS========
+****************************************/
+
+.header-website {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* BARRA SUPERIOR DENTRO DEL HEADER */
+
+.header-top-bar {
+  box-shadow: 1px 1px 2px 1px rgba(45, 45, 45, 0.2);
+}
+
+/* LISTA DE ELEMENTOS DENTRO DE HEADER INFO */
+
+ul.header-info-list {
+  text-align: center;
+  padding-top: 0.5rem;
+  margin-block-start: 0;
+}
+
+ul.header-info-list li {
+  display: inline;
+  list-style-type: none;
+  padding-right: 20px;
+  font-size: 0.8rem;
+}
+
+ul.header-info-list li:not(:first-child)::before {
+  content: "·";
+  color: rgb(0, 0, 0);
+  font-size: 1.5em;
+  margin-right: 0.5rem;
+  margin-left: -1rem;
+}
+
+/* MENÚ DE NAVEGACIÓN PRINCIPAL DENTRO DE HEADER TOP BAR */
+
+.header-navigation {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  align-content: center;
+  text-align: center;
+  margin-left: 6em;
+  margin-right: 6em;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* LOGO DE LA EMPRESA UBICADO DENTRO DE HEADER NAVIGATION */
+
+.navigation-logo {
+  align-content: center;
+}
+
+.navigation-logo img {
+  content: url("../../../media/logos/company-logo-test.png");
+  max-width: 75%;
+  filter: brightness(0) invert(0);
+  transition: all 0.5s;
+}
+
+.navigation-logo img:hover {
+  filter: brightness(1) invert(0);
+}
+
+/* MENU DE NAVEGACION DENTRO DE HEADER NAVIGATION */
+
+.navigation-top-menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  align-items: center;
+}
+
+/* ENLACES SIN SUBMENU DENTRO DEL MENU DE NAVEGACION */
+
+.top-menu-link {
+  text-align: center;
+  text-decoration: none;
+  color: #000;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.top-menu-link {
+  border-radius: 1.5rem;
+}
+
+.top-menu-link:hover {
+  background-color: #ffffff;
+  box-shadow: 0px 0px 2px 1px rgba(0, 0, 0, 0.2);
+  transition: 1s;
+}
+
+/* ENLACES CON SUBMENU E ICONO DENTRO DEL MENU DE NAVEGACION */
+
+.navigation-top-submenu {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  align-items: center;
+  text-align: center;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-radius: 1.5rem;
+  padding-left: 1.35rem;
+  padding-right: 1.35rem;
+}
+
+.navigation-top-submenu a {
+  text-decoration: none;
+  color: #000;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.navigation-top-submenu:hover {
+  background-color: #ffffff;
+  box-shadow: 0px 0px 2px 1px rgba(0, 0, 0, 0.2);
+  transition: 1s;
+}
+
+.navigation-top-submenu-list {
+  position: absolute;
+  background-color: #ffffff;
+  margin-top: 19rem;
+  margin-left: -1.5rem;
+  color: #fff;
+  width: 18%;
+  border-radius: 1rem;
+  border: 0.1rem solid rgba(114, 114, 114, 0.5);
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+  padding-left: 0.65rem;
+  padding-right: 0.65rem;
+}
+
+.navigation-top-submenu-list.display-grid {
+  animation: gradual-opacity-to-1-animation 0.5s;
+}
+
+.navigation-top-submenu-list.display-none {
+  animation: gradual-opacity-to-0-animation 0.5s ease forwards;
+}
+
+.top-submenu-link {
+  text-align: left;
+  margin-top: 0.25rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  padding-left: 1.5em;
+  border-radius: 1.5rem;
+  transition: all 0.5s;
+}
+
+.top-submenu-link:hover {
+  background-color: #ff8200;
+}
+
+.submenu-icon {
+  cursor: pointer;
+  margin-left: 1rem;
+}
+
+/************************************************
+===========MENÚ PARA MÓVILES- ESTILOS===========
+************************************************/
+
+/** BOTÓN PARA ACTIVAR MENÚ RESPONSIVO (PARA MÓVILES) **/
+
+.toggle-menu-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.5rem 0rem 1.5rem 0rem;
+}
+
+.toggle-menu-button span {
+  display: block;
+  width: 2.5rem;
+  height: 0.25rem;
+  background-color: #000;
+  border-radius: 99px;
+}
+
+.responsive-menu-toggle {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  padding-right: 2rem;
+}
+
+.responsive-menu-image {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding-left: 2rem;
+}
+
+.responsive-menu-image img {
+  content: url("../../../media/logos/company-logo-test.png");
+  max-width: 40%;
+  filter: brightness(0) invert(1);
+  transition: all 0.5s;
+}
+
+.navigation-toggle {
+  display: none;
+}
+
+.responsive-menu-icon {
+  font-size: 2.5rem;
+  color: #000000;
+  cursor: pointer;
+}
+
+.menu-anim-rotation {
+  animation: rotation-360-animation 0.5s;
+}
+
+.top-menu-responsive {
+  background: #000000;
+  position: absolute;
+  z-index: 9997;
+  width: 100%;
+  top: 0;
+  border-bottom-right-radius: 1rem;
+  border-bottom-left-radius: 1rem;
+  display: none;
+}
+
+.top-menu-responsive ul {
+  margin-block-start: 0em;
+  margin-block-end: 0em;
+  padding-inline-start: 0;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.top-menu-responsive.show-menu {
+  display: none;
+}
+
+.top-menu-responsive li::marker {
+  content: none;
+}
+
+.top-menu-responsive li {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  padding-left: 2rem;
+  text-align: left;
+}
+
+.top-menu-responsive li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: all 0.5s;
+}
+
+.top-menu-responsive li:hover a.responsive-menu-link {
+  color: #ff8200;
+}
+
+.top-menu-responsive.show-menu {
+  /* ANIMACION DE MENU RESPONSIVO - ANIMACION HACIA ABAJO */
+  animation: move-to-down-animation 0.5s;
+}
+
+.top-menu-responsive.hide-menu {
+  /* ANIMACION DE MENU RESPONSIVO - ANIMACION OPACIDAD INVERTIDA */
+  animation: gradual-opacity-to-0-animation 0.5s ease forwards;
+}
+
+/* RESPONSIVE NAVIGATION SUBMENU - PARA DISPOSITIVOS MOVILES */
+
+.responsive-navigation-submenu {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  align-items: center;
+  text-align: left;
+}
+
+.responsive-navigation-submenu a {
+  text-decoration: none;
+  color: #000;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.navigation-responsive-submenu-list {
+  position: relative;
+  color: #fff;
+  padding-top: 1.5rem;
+  padding-bottom: 0rem;
+  padding-left: 0rem;
+  padding-right: 0.65rem;
+  /*transition: all 0.5s;*/
+}
+
+.navigation-responsive-submenu-list.display-grid {
+  animation: gradual-opacity-to-1-animation 0.5s;
+}
+
+.navigation-responsive-submenu-list.display-none {
+  animation: gradual-opacity-to-0-animation 0.5s ease forwards;
+}
+
+.responsive-submenu-link {
+  text-align: left;
+  margin-top: 0.25rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  padding-left: 1.5em;
+  border-radius: 1.5rem;
+  transition: all 0.5s;
+}
+
+.responsive-submenu-link:hover {
+  color: #ff8200;
+}
+
+.responsive-submenu-icon {
+  color: #fff;
+  cursor: pointer;
+  margin-left: 1rem;
+}
+
+/****************************************
+===========BODY HTML - ESTILOS===========
+****************************************/
+
+.body-container section {
+  padding-top: 2rem;
+  padding-left: 12rem;
+  padding-right: 12rem;
+  padding-bottom: 4rem;
+}
+
+/****************************************
+=========FOOTER BLOCKS - ESTILOS=========
+****************************************/
+
+footer {
+  width: 100%;
+}
+
+footer .footer-blocks-section {
+  padding-top: 5rem;
+  padding-left: 12rem;
+  padding-right: 12rem;
+  padding-bottom: 2rem;
+}
+
+.footer-block .footer-logo-company img {
+  content: url("../../../media/logos/company-logo-test.png");
+  max-width: 40%;
+  transition: all 0.5s;
+}
+
+.footer-block .footer-logo-company img:hover {
+  filter: brightness(0) invert(1);
+}
+
+.footer-block .footer-message {
+  margin-top: 2rem;
+}
+
+.footer-block .footer-message p {
+  font-weight: 300;
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.footer-block .footer-menu {
+  justify-content: end;
+}
+
+.footer-block .footer-menu-link,
+.footer-block .footer-social-link {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #fff;
+  transition: all 0.5s;
+}
+
+.footer-block .footer-menu-link,
+.footer-block .footer-social-link text {
+  font-size: 0.65rem;
+}
+
+.footer-block .footer-social-media {
+  justify-content: center;
+}
+
+.footer-block .footer-social-media p {
+  margin-block-start: 0;
+  margin-block-end: 0;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 300;
+}
+
+.footer-block .footer-menu-link:hover,
+.footer-block .footer-social-link:hover {
+  color: #ff8200;
+}
+
+footer .footer-copyright {
+  padding-top: 2rem;
+  padding-left: 12rem;
+  padding-right: 12rem;
+  padding-bottom: 1rem;
+}

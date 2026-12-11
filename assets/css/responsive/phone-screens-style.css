@@ -1,0 +1,499 @@
+/****** CSS PARA RESPONSIVIDAD ******/
+
+/*===================================================================================*/
+/************************** VISTA PARA CELULARES MEDIANOS Y PEQUEÑOS *****************/
+/*===================================================================================*/
+
+@media only screen and (max-device-width: 480px) {
+  /********** ESTILOS GLOBALES **********/
+
+  /********************************************
+  =========TAMAÑOS DE FUENTE - ESTILOS=========
+  ********************************************/
+
+  .section-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+
+  .section-description,
+  .section-main-message {
+    font-size: 1.1rem;
+  }
+
+  /**********************************
+  =========BOTONES - ESTILOS=========
+  ***********************************/
+
+  .atelier-button {
+    font-size: 0.8rem;
+  }
+
+  /****************************************
+  =========MOBILE LAYOUT - ESTILOS=========
+  ****************************************/
+
+  body.mobile-layout {
+    margin: 0;
+    height: 100dvh;
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    overflow: hidden;
+    border-bottom: 0.65rem solid #303030;
+  }
+
+  .mobile-layout > .header-website {
+    position: relative;
+    inset: auto;
+    translate: none;
+    z-index: 1000;
+  }
+
+  .mobile-layout > .website-scroll {
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+  }
+
+  /****************************************
+  =========HEADER WEBSITE - ESTILOS=========
+  ****************************************/
+
+  .header-website {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 1000;
+    background-color: rgba(255, 255, 244, 0.6);
+    box-shadow: 1px 1px 2px 1px rgba(45, 45, 45, 0.2);
+  }
+
+  .header-navigation {
+    grid-template-columns: 1fr 1fr;
+    margin-left: 2em;
+    margin-right: 2em;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .header-top-bar {
+    box-shadow: none;
+  }
+
+  .header-info {
+    display: none;
+  }
+
+  /****************************************
+  =======NAVIGATION MENU - ESTILOS=========
+  ****************************************/
+
+  .navigation-top-menu {
+    display: none;
+  }
+
+  .navigation-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    animation: move-to-up-animation 0.5s;
+  }
+
+  .navigation-logo {
+    display: flex;
+    justify-content: start;
+  }
+
+  /****************************************
+  =========RESPONSIVE MENU - ESTILOS=========
+  ****************************************/
+
+  .responsive-menu-toggle .toggle-menu-button {
+    color: #fff;
+    font-size: 2.5rem;
+    display: block;
+    padding: 1.5rem 0rem 0.5rem 0rem;
+  }
+
+  .responsive-menu-icon {
+    margin-right: 0rem;
+    font-size: 5rem;
+  }
+
+  .top-menu-responsive.show-menu {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .top-menu-responsive.hide-menu {
+    animation: gradual-opacity-to-0-animation 0.5s ease forwards;
+  }
+
+  .menu-anim-rotation {
+    animation: rotation-360-animation 0.5s;
+  }
+
+  /***********************************************
+  ==========HOME-PAGE SECCIONES - ESTILOS=========
+  ***********************************************/
+  /* SECCIONES DE HOME-PAGE [PAGINA PRINCIPAL] */
+
+  .body-container section {
+    padding: 1rem 1rem 1rem 1rem;
+  }
+
+  /***********************************************
+          SECCION # 1 - BIENVENIDA - ESTILOS
+  ***********************************************/
+
+  .welcome-section {
+    margin-top: 0rem;
+    padding-top: 17rem !important;
+    padding-bottom: 3.1rem !important;
+    min-height: auto;
+  }
+
+  .welcome-section .section-title {
+    font-size: 1.8rem;
+  }
+
+  .welcome-section .section-description {
+    display: none;
+  }
+
+  .welcome-section .container-flex-row {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .welcome-text {
+    margin-top: 0rem;
+  }
+
+  .welcome-button {
+    margin-top: 1rem;
+    display: grid;
+  }
+
+  .welcome-button .atelier-button {
+    width: 100%;
+  }
+
+  /***********************************************
+          SECCION # 2 - SOBRE NOSOTROS - ESTILOS
+  ***********************************************/
+
+  .about-section {
+    margin-top: 0rem;
+    padding-top: 0rem !important;
+    padding-bottom: 5rem !important;
+  }
+
+  .about-section .container-flex-row {
+    align-items: inherit;
+  }
+
+  .about-ourteam-button {
+    float: right;
+  }
+
+  .about-images {
+    display: none;
+  }
+
+  /****************************************************************
+          SECCION # 3 - RESUMEN DE TRAYECTORIA DE TRABAJO - ESTILOS
+  *****************************************************************/
+
+  .workresume-section .section-container {
+    margin-top: 0rem;
+  }
+
+  .workresume-section {
+    margin-top: 0rem;
+    padding-top: 1rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  .workresume-section .container-flex-row {
+    flex-direction: column;
+    align-items: start !important;
+  }
+
+  .workresume-section .item-subtitle {
+    font-size: 0.85rem;
+  }
+
+  /**************************************************
+          SECCION # 4 - SERVICIOS OFRECIDOS - ESTILOS
+  ***************************************************/
+
+  .services-section .section-container {
+    margin-top: 0rem;
+  }
+
+  .services-section {
+    margin-top: 0rem;
+    padding-top: 1rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  .services-section .container-flex-row.mt-3 {
+    margin-top: 0rem;
+  }
+
+  .services-images.mt-1 {
+    margin-top: 1rem;
+  }
+
+  .services-images.row-type-1,
+  .services-images.row-type-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    justify-content: inherit;
+    align-items: inherit;
+  }
+
+  .services-images div {
+    text-align: left;
+    height: auto !important;
+  }
+
+  .container-service-image {
+    width: 100%;
+    height: auto;
+    position: inherit;
+    border-top-right-radius: 0rem;
+    border-top-left-radius: 0rem;
+    border-bottom-left-radius: 0.55rem;
+    border-bottom-right-radius: 0.55rem;
+    box-shadow: 0px 3px 0px 0px rgba(45, 45, 45, 0.1);
+  }
+
+  .services-images img {
+    border-top-right-radius: 0.55rem;
+    border-top-left-radius: 0.55rem;
+    border-bottom-right-radius: 0rem;
+    border-bottom-left-radius: 0rem;
+    position: inherit;
+    width: 100% !important;
+  }
+
+  .services-images.row-type-1 div:last-child img,
+  .services-images.row-type-2 div:first-child img {
+    max-width: 100%;
+  }
+
+  .service-image-description {
+    background: transparent;
+    color: #000000;
+    text-shadow: none;
+    position: inherit;
+    align-content: inherit;
+    padding: 1rem;
+    height: 312px;
+    border-radius: 0rem;
+    border: none;
+    transition: all 0.5s;
+  }
+
+  .service-image-description .atelier-button {
+    display: block;
+    width: 90%;
+  }
+
+  .services-button {
+    display: none;
+  }
+
+  /**************************************************
+          SECCION # 5 - PROYECTOS REALIZADOS - ESTILOS
+  ***************************************************/
+
+  .proyects-section .section-container {
+    margin-top: 0rem;
+  }
+
+  .proyects-section {
+    margin-top: 0rem;
+    padding-top: 1rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  .proyect-item img {
+    max-width: 100%;
+    border-radius: 0.5rem;
+    border: 0.1rem solid #fff;
+  }
+
+  .proyects-slider {
+    display: block;
+  }
+
+  .proyects-section .tns-outer {
+    display: block;
+  }
+
+  .proyects-images.row-type-1 {
+    display: none;
+  }
+
+  .proyects-details .section-subtitle.text-secondary {
+    color: #ff8200;
+  }
+
+  .proyect-title {
+    position: absolute;
+    bottom: 0;
+    color: #000000;
+    background-color: #fff;
+    padding: 0.1rem 1rem 0.1rem 1rem;
+    border-top-right-radius: 0.8rem;
+    border-top: 0.01rem solid rgb(98 98 98 / 30%);
+    border-right: 0.01rem solid rgb(98 98 98 / 30%);
+  }
+
+  .proyect-title h4 {
+    text-transform: uppercase;
+  }
+
+  .proyects-button.mt-3 {
+    margin-top: 3rem;
+  }
+
+  .proyects-button a {
+    display: block;
+  }
+
+  /******************************************
+          SECCION # 6 - TESTIMONIOS - ESTILOS
+  ******************************************/
+
+  .testimonials-container {
+    display: none;
+  }
+
+  .testimonials-slider {
+    display: block;
+  }
+
+  .testimonials-section .tns-outer {
+    display: block;
+  }
+
+  .testimonials-section .tns-controls {
+    margin-top: 2rem;
+  }
+
+  .testimonials-details .section-subtitle,
+  .testimonials-details .section-title {
+    text-align: left;
+  }
+
+  .text-item-testimonial,
+  .info-item-testimonial {
+    text-align: left;
+  }
+
+  p.item-testimonial {
+    font-size: 1rem;
+  }
+
+  .info-item-testimonial .item-author,
+  .info-item-testimonial .item-company {
+    font-size: 0.9rem;
+  }
+
+  /******************************************
+          SECCION # 7 - CLIENTES - ESTILOS
+  ******************************************/
+
+  .clients-details .section-subtitle.text-primary {
+    color: #000;
+  }
+
+  /******************************************
+          SECCION # 8 - CONTACTO - ESTILOS
+  ******************************************/
+
+  .contact-section .container-flex-row {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .contact-section .section-title {
+    font-size: 1.25rem;
+  }
+
+  .contact-section .container-flex-row.align-center {
+    align-items: flex-start;
+  }
+
+  .contact-container {
+    padding-bottom: 3rem;
+  }
+
+  /***********************************************
+  ========FOOTER - PIE DE PAGINA - ESTILOS=======
+  ***********************************************/
+
+  footer {
+    border-top: 0.5rem solid #2d2d2d;
+    border-bottom: 0.1rem solid #2d2d2d;
+  }
+
+  footer .footer-blocks-section {
+    padding: 3rem 1rem 1rem 1rem;
+  }
+
+  footer .footer-copyright {
+    padding: 1rem 1rem 1rem 1rem;
+  }
+
+  .footer-blocks-section.display-grid.grid-column-3-t1-t1-t2 {
+    grid-template-rows: 1fr;
+    grid-template-columns: none;
+  }
+
+  .footer-block .footer-logo-company img {
+    max-width: 50%;
+    filter: brightness(0) invert(1);
+  }
+
+  .footer-block .footer-logo-company img:hover {
+    filter: brightness(1) invert(0);
+  }
+
+  .footer-block .footer-message p {
+    font-size: 1rem;
+  }
+
+  .footer-block .footer-menu {
+    justify-content: start;
+    padding: 2rem 0rem 3rem 0rem;
+  }
+
+  .footer-block .footer-menu-link,
+  .footer-block .footer-social-link text {
+    font-size: 0.85rem;
+  }
+
+  .footer-block .footer-social-media {
+    justify-content: start;
+    padding: 1rem 0rem 1rem 0rem;
+  }
+
+  .footer-block .footer-social-media p {
+    font-size: 1rem;
+  }
+
+  .footer-copyright .section-subtitle {
+    font-size: 0.85rem;
+    text-transform: none;
+    font-weight: 300;
+  }
+}

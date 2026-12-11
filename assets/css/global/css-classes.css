@@ -1,0 +1,355 @@
+/****************************************
+#########################################
+    CLASES CSS DE LA WEB - VERSIÓN 1.0
+#########################################
+****************************************/
+
+/** CLASES - MOSTRAR EN PANTALLA [DISPLAY] **/
+
+.display-none {
+  display: none;
+  transition: all 0.5s;
+}
+
+.display-grid {
+  display: grid;
+  transition: all 0.5s;
+}
+
+/** CLASES - PLANTILLA DE GRILLAS EN FILAS [GRIDS ROWS] **/
+
+.grid-row-1 {
+  grid-template-rows: 1fr;
+}
+
+.grid-row-2 {
+  grid-template-rows: 1fr 1fr;
+}
+
+.grid-row-3 {
+  grid-template-rows: 1fr 1fr 1fr;
+}
+
+.grid-row-4 {
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+
+.grid-row-5 {
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.grid-r-gap-0 {
+  row-gap: 0;
+}
+
+.grid-r-gap-1 {
+  row-gap: 1rem;
+}
+
+.grid-r-gap-2 {
+  row-gap: 2rem;
+}
+
+.grid-r-gap-3 {
+  row-gap: 3rem;
+}
+
+.grid-r-gap-5 {
+  row-gap: 5rem;
+}
+
+.grid-r-gap-10 {
+  row-gap: 10rem;
+}
+
+/** CLASES - PLANTILLA DE GRILLAS EN COLUMNAS [GRIDS COLUMNS] **/
+
+.grid-column-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.grid-column-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.grid-column-3-t1-t1-t2 {
+  grid-template-columns: 1fr 1fr 2fr;
+}
+
+.grid-column-3-t2-t1-t1 {
+  grid-template-columns: 2fr 1fr 1fr;
+}
+
+.grid-column-3-t1-t2-t2 {
+  grid-template-columns: 1fr 2fr 2fr;
+}
+
+.grid-column-3-t1-t2-t1 {
+  grid-template-columns: 1fr 2fr 1fr;
+}
+
+.grid-c-gap-0 {
+  column-gap: 0;
+}
+
+.grid-c-gap-1 {
+  column-gap: 1rem;
+}
+
+.grid-c-gap-2 {
+  column-gap: 2rem;
+}
+
+.grid-c-gap-3 {
+  column-gap: 3rem;
+}
+
+.grid-c-gap-5 {
+  column-gap: 5rem;
+}
+
+.grid-c-gap-10 {
+  column-gap: 10rem;
+}
+
+/** CLASES - ALINEACIÓN DE TEXTO, IMAGENES Y ELEMENTOS HTML **/
+
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/** CLASES - CONTENEDORES FLEX EN FILAS Y COLUMNAS **/
+
+.container-flex-row {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.container-flex-column {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.flex-1-1-0 {
+  flex: 1 1 0px;
+}
+
+/** CLASES - COLORES DE FONDO **/
+
+.bg-secondary-solid {
+  background-color: rgba(45, 45, 45, 1);
+  transition: all 0.5s;
+}
+
+.bg-white-solid {
+  background-color: rgba(255, 255, 255, 1);
+  transition: all 0.5s;
+}
+
+.bg-gray-solid {
+  background-color: rgba(255, 255, 244, 1);
+  transition: all 0.5s;
+}
+
+.bg-gray-transparent-06 {
+  background-color: rgba(255, 255, 244, 0.6);
+  transition: all 0.5s;
+}
+
+.bg-gray-transparent-07 {
+  background-color: rgba(255, 255, 244, 0.7);
+  transition: all 0.5s;
+}
+
+/** CLASES - ANIMACIONES**/
+
+.animation-rotation {
+  animation: rotation-360-animation 0.5s;
+}
+
+.animation-move-to-up {
+  animation: move-to-up-animation 0.5s;
+}
+
+.animation-move-to-down {
+  animation: move-to-down-animation 0.5s;
+}
+
+.animation-move-to-left {
+  animation: move-to-left-animation 0.5s;
+}
+
+.animation-move-to-right {
+  animation: move-to-right-animation 0.5s;
+}
+
+/* ANIMACIÓN DE ENTRADA DE CARGA DE ELEMENTOS */
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/** CLASES - BOTONES **/
+
+.atelier-button {
+  border-radius: 1.5rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-size: 0.6rem;
+  font-weight: 800;
+  text-align: center;
+  padding: 1rem 1.1rem 1rem 1.1rem;
+  transition: all 0.5s;
+}
+
+.primary-button {
+  background-color: #ff8200;
+  color: #000000;
+}
+
+.primary-button:hover {
+  color: #fff;
+}
+
+.secondary-button {
+  background-color: #000;
+  color: #fff;
+}
+
+.secondary-button:hover {
+  color: #000;
+  background-color: #ff8200;
+}
+
+/** CLASES - COLORES DE TEXTO **/
+
+.text-primary {
+  color: #ff8200;
+}
+
+.text-secondary {
+  color: #000;
+}
+
+.text-white {
+  color: #fff;
+}
+
+/** CLASES - TAMAÑOS DE TEXTO **/
+
+.section-subtitle {
+  text-transform: uppercase;
+  font-size: 0.65rem;
+}
+
+.section-title {
+  font-weight: 300;
+  font-size: 2rem;
+}
+
+.section-description,
+.section-main-message {
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+
+.section-main-message {
+  word-wrap: normal;
+}
+
+.item-title {
+  font-weight: 300;
+  font-size: 2rem;
+}
+
+.item-title-bold {
+  font-weight: 400;
+  font-size: 2rem;
+}
+
+.item-title-bolder {
+  font-weight: 500;
+  font-size: 2rem;
+}
+
+.item-name {
+  font-weight: 300;
+  font-size: 1.2rem;
+}
+
+.item-description {
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+
+.item-testimonial {
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+
+.item-subtitle {
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+.item-author {
+  font-size: 0.65rem;
+  margin-block-end: 0;
+}
+
+.item-company {
+  font-size: 0.65rem;
+  font-weight: 400;
+  margin-block-start: 0.5em;
+  margin-block-end: 0;
+}
+
+/** CLASES - MÁRGENES HACIA EL CONTENEDOR **/
+
+.mt-1 {
+  margin-top: 1rem;
+}
+
+.mt-2 {
+  margin-top: 2rem;
+}
+
+.mt-3 {
+  margin-top: 3rem;
+}
+
+.mb-1 {
+  margin-bottom: 1rem;
+}
+
+.mb-2 {
+  margin-bottom: 2rem;
+}
+
+.mb-3 {
+  margin-bottom: 3rem;
+}

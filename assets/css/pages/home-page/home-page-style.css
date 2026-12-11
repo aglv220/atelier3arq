@@ -1,0 +1,406 @@
+/****************************************
+#########################################
+    ESTILOS - HOME PAGE - VERSIÓN 1.0
+#########################################
+****************************************/
+
+/**===|| SECCIÓN # 1 : BIENVENIDA ||===**/
+
+.welcome-section {
+  background:
+    linear-gradient(rgba(45, 45, 45, 0.5)),
+    url("../../../../media/wallpapers/demo-arquitectura.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 600px;
+  margin-top: -13.7rem;
+}
+
+.welcome-text {
+  margin-top: 25rem;
+}
+
+.welcome-button {
+  margin-top: 35rem;
+}
+
+.welcome-button a {
+  float: right;
+}
+
+/**===|| SECCIÓN # 2 : ACERCA DE NOSOTROS ||===**/
+
+.about-ourteam-button {
+  margin-top: 3rem;
+}
+
+.group-images-presentation {
+  padding-left: 2rem;
+}
+
+.group-images-presentation .image-presentation-container img {
+  position: absolute;
+  max-width: 20%;
+  border-radius: 0.5rem;
+  box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.2);
+  filter: grayscale(100%);
+  transition: all 0.5s;
+}
+
+.group-images-presentation .image-presentation-container img:hover {
+  filter: grayscale(0%);
+  transform: translateX(-2vh);
+}
+
+.group-images-presentation .image-presentation-container:first-child img:hover {
+  transform: translateX(-2vh);
+  z-index: 2;
+}
+
+.group-images-presentation .image-presentation-container:last-child img:hover {
+  transform: translateX(2vh);
+}
+
+.group-images-presentation .image-presentation-container {
+  background: linear-gradient(rgba(34, 35, 35, 0.5));
+}
+
+.group-images-presentation .image-presentation-container:first-child img {
+  margin-top: -10rem;
+}
+
+.group-images-presentation .image-presentation-container:last-child img {
+  margin-left: 12rem;
+  margin-top: -2rem;
+  z-index: 1;
+}
+
+.image-1-presentation {
+  content: url("../../../../media/images/casa-moderna-demo.jpg");
+}
+
+.image-2-presentation {
+  content: url("../../../../media/images/casa-urbana-demo.jpg");
+}
+
+/**===|| SECCIÓN # 3 : RESUMEN DE TRAYECTORIA DE TRABAJO ||===**/
+
+.workresume-section {
+  background:
+    linear-gradient(rgba(45, 45, 45, 0.98)),
+    url("../../../../media/wallpapers/patron-cuadricula-demo.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.workresume-section .section-container {
+  margin-top: 3rem;
+}
+
+.stadistic-resume {
+  cursor: pointer;
+}
+
+.stadistic-resume p.item-subtitle::after {
+  content: "";
+  width: 0px;
+  height: 0.2rem;
+  display: block;
+  background: #ff8200;
+  transition: 300ms;
+}
+
+.stadistic-resume:hover p.item-subtitle::after {
+  width: 80%;
+}
+
+.container-stadistic-resume .stadistic-resume p:last-child {
+  margin-top: -1.2rem;
+}
+
+/**===|| SECCIÓN # 4 : SERVICIOS ||===**/
+
+.services-images.row-type-1 {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  gap: 0px 1.5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.services-images.row-type-2 {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  gap: 0px 1.3rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.services-images div {
+  text-align: center;
+}
+
+.container-service-image {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  cursor: pointer;
+}
+
+.services-images img {
+  border-radius: 0.55rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: all 0.5s;
+}
+
+.service-image-description {
+  background: linear-gradient(rgba(45, 45, 45, 0.5));
+  color: #fff;
+  text-shadow: 1px 2px 0px #000000;
+  z-index: 100;
+  position: absolute;
+  padding: 1rem;
+  height: 312px;
+  align-content: end;
+  border-radius: 0.55rem;
+  transition: all 0.5s;
+}
+
+.service-image-description .item-description {
+  margin-bottom: 2rem;
+}
+
+.container-service-image:hover img {
+  transform: scale(1.025);
+}
+
+.container-service-image:hover .service-image-description {
+  transform: scale(1.025);
+  text-shadow: 1px 2px 0px #ae5b02;
+}
+
+.services-images.row-type-1 div:first-child img,
+.services-images.row-type-2 div:last-child img {
+  content: url("../../../../media/images/sample-service-image-1.jpeg");
+  max-width: 100%;
+}
+
+.services-images.row-type-1 div:last-child img,
+.services-images.row-type-2 div:first-child img {
+  content: url("../../../../media/images/sample-service-image-3.jpg");
+  max-width: 97%;
+}
+
+.services-images.row-type-1 div:last-child .service-image-description,
+.services-images.row-type-2 div:first-child .service-image-description {
+  max-width: 90%;
+  height: 410px;
+}
+
+.services-images.row-type-1 div:first-child .service-image-description,
+.services-images.row-type-2 div:last-child .service-image-description {
+  height: 412px;
+}
+
+.services-images.mt-1 {
+  margin-top: 4rem;
+}
+
+.services-button.mt-2 {
+  margin-top: 6rem;
+}
+
+.service-image-description .atelier-button {
+  display: none;
+}
+
+/**===|| SECCIÓN # 5 : PROYECTOS ||===**/
+
+.proyects-images.row-type-1 {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1fr;
+  gap: 0px 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.proyects-images img {
+  border-radius: 0.55rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: all 0.5s;
+}
+
+.container-proyect-image {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  cursor: pointer;
+}
+
+.proyect-image-description {
+  background: linear-gradient(rgba(45, 45, 45, 0.4));
+  color: #fff;
+  text-shadow: 1px 2px 0px #000000;
+  z-index: 100;
+  position: absolute;
+  padding: 1rem;
+  height: 490px;
+  width: 90.5%;
+  align-content: end;
+  border-radius: 0.55rem;
+  transition: all 0.5s;
+}
+
+.proyects-images.row-type-1 img {
+  content: url("../../../../media/images/sample-service-image-2.jpeg");
+  max-width: 100%;
+}
+
+.proyects-slider {
+  display: none;
+}
+
+.proyects-section .tns-outer {
+  display: none;
+}
+
+/* IMAGENES EN COLUMNAS */
+
+.proyects-images.column-type-1 {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 0.5rem 0rem;
+  padding: 1rem;
+  align-items: center;
+}
+
+.container-proyect-image-column {
+  width: 100%;
+  height: 170px;
+  position: relative;
+  cursor: pointer;
+}
+
+.proyect-image-column-description {
+  background: linear-gradient(rgba(0, 0, 0, 0.4));
+  color: #fff;
+  text-shadow: 1px 2px 0px #000000;
+  z-index: 100;
+  position: absolute;
+  padding: 1rem;
+  height: 224px;
+  width: 92%;
+  align-content: end;
+  border-radius: 0.55rem;
+  transition: all 0.5s;
+}
+
+.proyects-button.mt-3 {
+  margin-top: 7rem;
+}
+
+.proyects-images.column-type-1 .container-proyect-image-column:last-child {
+  margin-top: 3.5rem;
+}
+
+.proyects-images.column-type-1 img {
+  content: url("../../../../media/images/sample-service-image-1.jpeg");
+  max-width: 100%;
+}
+
+.container-proyect-image:hover img {
+  transform: scale(1.025);
+}
+
+.container-proyect-image:hover .proyect-image-description {
+  transform: scale(1.025);
+  text-shadow: 1px 1px 0px #ff8200;
+}
+
+.container-proyect-image-column:hover img {
+  transform: scale(1.025);
+}
+
+.container-proyect-image-column:hover .proyect-image-column-description {
+  transform: scale(1.025);
+  text-shadow: 1px 1px 0px #ff8200;
+}
+
+/**===|| SECCIÓN # 6 : TESTIMONIOS ||===**/
+
+.testimonials-section {
+  background:
+    linear-gradient(rgba(45, 45, 45, 0.97)),
+    url("../../../../media/wallpapers/patron-cuadricula-demo.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.testimonials-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0px 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.testimonial-item {
+  padding: 2.5rem;
+  border-radius: 0.5rem;
+  height: 55%;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+}
+
+.testimonial-item:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+.text-item-testimonial {
+  align-content: start;
+}
+
+.info-item-testimonial {
+  align-content: end;
+}
+
+.testimonials-slider {
+  display: none;
+}
+
+.testimonials-section .tns-outer {
+  display: none;
+}
+
+/**===|| SECCIÓN # 7 : CLIENTES ||===**/
+
+.clients-section .clients-slider img {
+  content: url("../../../../media/images/cliente-demo.jpg");
+  max-width: 100%;
+}
+
+.tns-controls [aria-controls] {
+  color: #000000;
+  background: #ff8200;
+  transition: all 0.5s;
+}
+
+.tns-controls [aria-controls]:hover {
+  background: #000000;
+  color: #fff;
+}
+
+/**===|| SECCIÓN # 8 : CONTACTO ||===**/
+
+.contact-section {
+  background:
+    linear-gradient(rgba(45, 45, 45, 0.97)),
+    url("../../../../media/wallpapers/patron-cuadricula-demo.jpg");
+  background-size: cover;
+  background-position: center;
+}

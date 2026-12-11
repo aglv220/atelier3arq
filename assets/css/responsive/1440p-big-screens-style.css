@@ -1,0 +1,351 @@
+/****** CSS PARA RESPONSIVIDAD ******/
+
+/*===================================================================================*/
+/*************** VISTA PARA PANTALLAS DE ESCRITORIO GRANDES 2K / 1440P ***************/
+/*===================================================================================*/
+
+@media (min-width: 2400px) {
+  /********** ESTILOS GLOBALES **********/
+
+  /********************************************
+  =========TAMAÑOS DE FUENTE - ESTILOS=========
+  ********************************************/
+
+  .section-subtitle {
+    font-size: 1.35rem;
+  }
+
+  .section-title {
+    font-size: 3.3rem;
+    font-weight: 400;
+  }
+
+  .section-description,
+  .section-main-message {
+    font-size: 1.6rem;
+  }
+
+  /**********************************
+  =========BOTONES - ESTILOS=========
+  ***********************************/
+
+  .atelier-button {
+    font-size: 1.15rem;
+    padding: 1.5rem 2.4rem 1.5rem 2.4rem;
+  }
+
+  /****************************************
+  =========HEADER WEBSITE - ESTILOS=========
+  ****************************************/
+
+  .header-top-bar {
+    padding-left: 20rem;
+    padding-right: 20rem;
+    padding-bottom: 1rem;
+  }
+
+  ul.header-info-list li {
+    font-size: 1.4rem;
+  }
+
+  .top-menu-link {
+    font-size: 1.5em;
+  }
+
+  .navigation-top-submenu a {
+    font-size: 1.5em;
+  }
+
+  .navigation-top-submenu-list {
+    margin-top: 23rem;
+  }
+
+  /***********************************************
+  ==========HOME-PAGE SECCIONES - ESTILOS=========
+  ***********************************************/
+  /* SECCIONES DE HOME-PAGE [PAGINA PRINCIPAL] */
+
+  .body-container section {
+    padding-top: 2rem;
+    padding-left: 30rem;
+    padding-right: 30rem;
+    padding-bottom: 4rem;
+  }
+
+  /***********************************************
+          SECCION # 1 - BIENVENIDA - ESTILOS
+  ***********************************************/
+
+  .welcome-section {
+    margin-top: -16.7rem;
+    min-height: 1370px;
+    align-content: end;
+  }
+
+  .welcome-section .container-flex-row {
+    padding-bottom: 5rem;
+  }
+
+  .welcome-section .container-flex-row.align-center {
+    align-items: end;
+  }
+
+  /***********************************************
+          SECCION # 2 - SOBRE NOSOTROS - ESTILOS
+  ***********************************************/
+
+  .about-section {
+    padding-top: 6rem !important;
+    padding-bottom: 14rem !important;
+  }
+
+  .about-details {
+    padding-right: 10rem;
+  }
+
+  .about-ourteam-button {
+    margin-top: 5.5rem;
+  }
+
+  .group-images-presentation .image-presentation-container:first-child img {
+    margin-top: -16rem;
+  }
+
+  .group-images-presentation .image-presentation-container:last-child img {
+    margin-left: 25rem;
+    margin-top: 1rem;
+  }
+
+  /****************************************************************
+          SECCION # 3 - RESUMEN DE TRAYECTORIA DE TRABAJO - ESTILOS
+  *****************************************************************/
+
+  .workresume-section {
+    padding-top: 2rem !important;
+    padding-bottom: 6rem !important;
+  }
+
+  .workresume-details {
+    padding-right: 10rem;
+  }
+
+  .stadistic-resume .item-title-bolder {
+    font-size: 3.5rem;
+  }
+
+  .stadistic-resume .item-subtitle {
+    font-size: 1.2rem;
+  }
+
+  /**************************************************
+          SECCION # 4 - SERVICIOS OFRECIDOS - ESTILOS
+  ***************************************************/
+
+  .services-section {
+    padding-top: 6rem !important;
+    padding-bottom: 11rem !important;
+  }
+
+  .services-images.row-type-2.mt-1 {
+    margin-top: 1.4rem;
+  }
+
+  .services-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  .services-images.row-type-1 div:first-child .service-image-description,
+  .services-images.row-type-2 div:last-child .service-image-description {
+    width: 96.6%;
+    height: 92.3%;
+  }
+
+  .services-images.row-type-1 div:last-child .service-image-description,
+  .services-images.row-type-2 div:first-child .service-image-description {
+    max-width: 92%;
+    height: 92.3%;
+  }
+
+  .service-image-description .item-name {
+    font-size: 1.7rem;
+  }
+
+  .service-image-description .item-description {
+    font-size: 1.4rem;
+  }
+
+  /**************************************************
+          SECCION # 5 - PROYECTOS REALIZADOS - ESTILOS
+  ***************************************************/
+
+  .proyects-section {
+    padding-bottom: 11rem !important;
+  }
+
+  .container-proyect-image {
+    height: 600px;
+  }
+
+  .container-proyect-image-column {
+    height: 291px;
+  }
+
+  .proyects-images.row-type-1 img,
+  .proyects-images.column-type-1 img {
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .proyects-images.column-type-1 {
+    gap: 0rem 0rem;
+    padding: 0;
+  }
+
+  .proyect-image-description {
+    width: 93%;
+  }
+
+  .proyect-image-column-description {
+    width: 94.6%;
+  }
+
+  .proyect-image-description .item-subtitle,
+  .proyect-image-column-description .item-subtitle {
+    font-size: 1.25rem;
+    margin-inline-start: 2rem;
+  }
+
+  .proyects-images.row-type-1 .proyect-image-description {
+    height: 94.5%;
+  }
+
+  .proyects-images.column-type-1 .proyect-image-column-description {
+    height: 89.1%;
+  }
+
+  .proyects-images.column-type-1 .container-proyect-image-column:last-child {
+    margin-top: 0.5rem;
+  }
+
+  .proyects-button.mt-3 {
+    margin-top: 5rem;
+  }
+
+  /******************************************
+          SECCION # 6 - TESTIMONIOS - ESTILOS
+  ******************************************/
+
+  .testimonials-section {
+    padding-top: 5rem !important;
+    padding-bottom: 6.5rem !important;
+  }
+
+  .text-item-testimonial .fa-3x {
+    font-size: 5em;
+  }
+
+  .item-testimonial {
+    font-size: 1.6rem;
+  }
+
+  .info-item-testimonial .item-author {
+    font-size: 1.4rem;
+  }
+
+  .info-item-testimonial .item-company {
+    font-size: 1.35rem;
+  }
+
+  .testimonial-item {
+    height: 700px;
+  }
+
+  /******************************************
+          SECCION # 7 - CLIENTES - ESTILOS
+  ******************************************/
+
+  .clients-section {
+    padding-top: 11rem !important;
+    padding-bottom: 9rem !important;
+  }
+
+  .clients-details .section-subtitle {
+    color: #000;
+  }
+
+  /******************************************
+          SECCION # 8 - CONTACTO - ESTILOS
+  ******************************************/
+
+  .contact-section {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  .contact-section .section-title {
+    font-size: 2.5rem;
+  }
+
+  /***********************************************
+  ========FOOTER - PIE DE PAGINA - ESTILOS=======
+  ***********************************************/
+
+  footer {
+    border-top: 0.5rem solid #2d2d2d;
+    border-bottom: 0.1rem solid #2d2d2d;
+  }
+
+  footer .footer-blocks-section {
+    padding-top: 9rem !important;
+    padding-bottom: 6rem !important;
+  }
+
+  .footer-blocks-section.display-grid.grid-column-3-t1-t1-t2 {
+    grid-template-columns: 0.5fr 1fr 1fr;
+  }
+
+  .footer-block .footer-logo-company img {
+    max-width: 50%;
+  }
+
+  .footer-block .footer-message p {
+    font-size: 1.6rem;
+  }
+
+  .footer-block .footer-message {
+    margin-top: 4rem;
+  }
+
+  .footer-block .footer-menu {
+    justify-content: center;
+  }
+
+  .footer-menu.display-grid.grid-r-gap-2,
+  .footer-social-media.display-grid.grid-r-gap-2 {
+    row-gap: 4rem;
+  }
+
+  .footer-block .footer-menu-link,
+  .footer-block .footer-social-link text {
+    font-size: 1.6rem;
+  }
+
+  .footer-block a.footer-social-link {
+    font-size: 1.75rem;
+  }
+
+  .footer-block .footer-social-media {
+    justify-content: start;
+  }
+
+  .footer-block .footer-social-media p {
+    font-size: 1.5rem;
+  }
+}

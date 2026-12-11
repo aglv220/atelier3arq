@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Atelier3Arq</title>
+
+    <!-- FAVICON DE LA WEB -->
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+
+    <!-- FONT FAMILY MONTSERRAT - GOOGLE APIS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- FUENTES - PAQUETE DE ICONOS SVG -->
+    <script src="https://kit.fontawesome.com/aa763a1e2c.js" crossorigin="anonymous"></script>
+
+    <!-- HOJA DE ESTILOS - PAQUETE ADICIONAL DE ICONOS -->
+
+    <link rel="stylesheet" href="assets/css/icons/custom-icons.min.css">
+
+    <!-- HOJA DE ESTILOS - ANIMACIONES DE LA WEB -->
+
+    <link rel="stylesheet" href="assets/css/global/web-animations.css">
+
+    <!-- HOJA DE ESTILOS - CLASES CSS GENERALES -->
+
+    <link rel="stylesheet" href="assets/css/global/css-classes.css">
+
+    <!-- HOJA DE ESTILOS - HOMEPAGE CSS -->
+
+    <link rel="stylesheet" href="assets/css/pages/home-page/home-page-style.css">
+
+    <!-- HOJA DE ESTILOS - CSS GLOBAL PARA TODAS LAS PAGINAS -->
+
+    <link rel="stylesheet" href="assets/css/global/global-style.css">
+
+    <!-- COMPLEMENTO CSS - TINY SLIDER -->
+
+    <link rel="stylesheet" href="node_modules/tiny-slider/dist/tiny-slider.css">
+
+    <!--########### HOJA DE ESTILOS - ESTILOS RESPONSIVOS POR TAMAÑO DE PANTALLA ###########-->
+
+    <!-- PANTALLAS PEQUEÑAS -->
+
+    <link rel="stylesheet" href="assets/css/responsive/small-screens-style.css">
+
+    <!-- PANTALLAS MEDIANAS -->
+
+    <link rel="stylesheet" href="assets/css/responsive/medium-screens-style.css">
+
+    <!-- PANTALLAS GRANDES - 1440P (2K MAC) - 2560 X 1440 -->
+
+    <link rel="stylesheet" href="assets/css/responsive/1440p-big-screens-style.css">
+
+    <!-- PANTALLAS GRANDES - 1080P - 1920 X 1080 -->
+
+    <link rel="stylesheet" href="assets/css/responsive/1080p-big-screens-style.css">
+
+    <!-- PANTALLAS DE CELULAR -->
+
+    <link rel="stylesheet" href="assets/css/responsive/phone-screens-style.css">
+
+    <!-- SCRIPT JS - VALIDACIÓN DE CARACTERES -->
+    <script src="assets/js/custom-scripts/validation/characters-validation.js"></script>
+
+</head>
+
+<body class="mobile-layout">
+
+    <header class="header-website">
+
+        <div class="header-top-bar bg-gray-transparent-06">
+
+            <div class="header-info animation-move-to-right">
+
+                <ul class="header-info-list">
+                    <li>Arquitectura</li>
+                    <li>Construcción</li>
+                    <li>Aislación</li>
+                    <li>Consultoría</li>
+                </ul>
+
+            </div>
+
+            <div class="header-navigation">
+
+                <div class="navigation-logo">
+                    <img alt="Logotipo principal de la empresa" class="animation-move-to-down">
+                </div>
+
+                <nav class="navigation-toggle">
+
+                    <div class="responsive-menu-icon">
+                        <button class="toggle-menu-button" aria-label="Abrir menú" onclick="toggle_responsive_menu()">
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+
+                </nav>
+
+                <div class="navigation-top-menu animation-move-to-left">
+
+                    <a href="#" class="top-menu-link">Inicio</a>
+
+                    <a href="#" class="top-menu-link">Nosotros</a>
+
+                    <div class="navigation-top-submenu">
+
+                        <a href="#" class="toggle-submenu-parent">Servicios</a>
+
+                        <div class="submenu-icon toggle-submenu">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+
+                        <div class="navigation-top-submenu-list display-none">
+
+                            <a href="#" class="top-submenu-link">Arquitectura</a>
+
+                            <a href="#" class="top-submenu-link">Construcción</a>
+
+                            <a href="#" class="top-submenu-link">Aislación</a>
+
+                            <a href="#" class="top-submenu-link">Consultoría</a>
+
+                        </div>
+
+                    </div>
+
+                    <a href="#" class="top-menu-link">Proyectos</a>
+
+                    <a href="#" class="top-menu-link">Contáctanos</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- LISTA DE NAVEGACION PARA MOVILES OCULTA -->
+
+        <div class="top-menu-responsive">
+
+            <div class="responsive-menu-toggle">
+                <button class="toggle-menu-button" aria-label="Abrir menú" onclick="toggle_responsive_menu()">
+                    &times;
+                </button>
+            </div>
+
+            <div class="responsive-menu-image">
+                <img alt="">
+            </div>
+
+            <ul>
+                <li>
+                    <a class="responsive-menu-link" href="#">Inicio</a>
+                </li>
+                <li>
+                    <a class="responsive-menu-link" href="#">Nosotros</a>
+                </li>
+                <li>
+                    <div class="responsive-navigation-submenu">
+
+                        <a class="responsive-menu-link toggle-responsive-parent-submenu" href="#">Servicios</a>
+
+                        <div class="responsive-submenu-icon toggle-responsive-submenu">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+
+                        <div class="navigation-responsive-submenu-list display-none">
+
+                            <a href="#" class="responsive-submenu-link">Arquitectura</a>
+
+                            <a href="#" class="responsive-submenu-link">Construcción</a>
+
+                            <a href="#" class="responsive-submenu-link">Aislación</a>
+
+                            <a href="#" class="responsive-submenu-link">Consultoría</a>
+
+                        </div>
+
+                    </div>
+                </li>
+                <li>
+                    <a class="responsive-menu-link" href="#">Proyectos</a>
+                </li>
+                <li>
+                    <a class="responsive-menu-link" href="#">Contáctanos</a>
+                </li>
+            </ul>
+
+        </div>
+
+    </header>
+
+    <div class="website-scroll">
+
+        <div class="body-container">
+
+            <!-- SECCION # 1 - MENSAJE DE BIENVENIDA A LA WEB -->
+
+            <section class="welcome-section observer-section" obs-id="s-transparent">
+
+                <div class="container-flex-row align-center">
+
+                    <div class="welcome-text flex-1-1-0 text-white">
+
+                        <h5 class="section-subtitle fade-in-up">
+                            Arquitectura para todos
+                        </h5>
+                        <h2 class="section-title fade-in-up">
+                            Arquitectura y construcción <br>en Viña del Mar
+                        </h2>
+                        <p class="section-description fade-in-up">
+                            Estudio de arquitectura y construcción en Viña del Mar.
+                        </p>
+                        <p class="section-main-message fade-in-up">
+                            La arquitectura da forma a los espacios y es una proyección del lugar donde se encuentra,
+                            creando
+                            una experiencia que inspira y mejora
+                            la vida de las personas. Te acompañamos desde el diseño
+                            y los permisos hasta el final de obra.
+                        </p>
+                    </div>
+
+                    <div class="welcome-button flex-1-1-0">
+                        <a href="#" class="atelier-button primary-button fade-in-up">Hablemos de tu proyecto <i
+                                class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SECCION # 2 - ACERCA DE NOSOTROS (LA EMPRESA) -->
+
+            <section class="about-section observer-section" obs-id="s-solid">
+
+                <div class="container-flex-row align-center mt-3">
+
+                    <div class="about-details flex-1-1-0">
+
+                        <h5 class="section-subtitle text-primary fade-in-up">
+                            Sobre Atelier 3arq
+                        </h5>
+
+                        <h2 class="section-title fade-in-up">
+                            Diseño con propósito
+                        </h2>
+
+                        <p class="section-main-message fade-in-up">
+                            Un arquitecto es un dibujante de sueños, los recursos limitados que tengas no son una razón
+                            para
+                            aceptar la mediocridad ni la mala arquitectura.
+                        </p>
+
+                        <p class="section-main-message fade-in-up">
+                            Somos un estudio de arquitectura de Viña del Mar y trabajamos desde 2010 en la Región de
+                            Valparaíso, con la convicción de que la buena arquitectura no es un lujo, sino una
+                            necesidad. A
+                            lo largo de nuestra gestión hemos realizado diversos encargos ante la DOM, el SAG y el
+                            MINVU,
+                            con más de 24.000 m² de arquitectura y construcción.
+                        </p>
+
+                        <div class="about-ourteam-button">
+                            <a href="#" class="atelier-button secondary-button fade-in-up">
+                                Conoce a nuestro equipo <i class="fa-solid fa-chevron-right"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="about-images flex-1-1-0">
+
+                        <div class="group-images-presentation">
+
+                            <div class="image-presentation-container">
+                                <img class="image-1-presentation fade-in-up" alt="">
+                            </div>
+
+                            <div class="image-presentation-container">
+                                <img class="image-2-presentation fade-in-up" alt="">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SECCION # 3 - RESUMEN DE RECORRIDO LABORAL -->
+
+            <section class="workresume-section observer-section" obs-id="s-solid">
+
+                <div class="section-container container-flex-row align-center text-white">
+
+                    <div class="workresume-details flex-1-1-0">
+
+                        <h5 class="section-subtitle text-primary fade-in-up">
+                            Trayectoria
+                        </h5>
+
+                        <h2 class="section-title fade-in-up">
+                            Más de una década de oficio
+                        </h2>
+
+                        <p class="section-main-message fade-in-up">
+                            Cada número refleja años de compromiso con la excelencia, la innovación y el detalle
+                            constructivo.
+                        </p>
+
+                    </div>
+
+                    <div class="workresume-stadistics flex-1-1-0">
+
+                        <div class="container-stadistic-resume display-grid grid-column-2">
+                            <div class="stadistic-resume fade-in-up">
+                                <p class="item-title-bolder">+15</p>
+                                <p class="item-subtitle">Años de experiencia</p>
+                            </div>
+                            <div class="stadistic-resume fade-in-up">
+                                <p class="item-title-bolder">+28</p>
+                                <p class="item-subtitle">Proyectos realizados</p>
+                            </div>
+                            <div class="stadistic-resume fade-in-up">
+                                <p class="item-title-bolder">+24k</p>
+                                <p class="item-subtitle">M² construidos</p>
+                            </div>
+                            <div class="stadistic-resume fade-in-up">
+                                <p class="item-title-bolder">100%</p>
+                                <p class="item-subtitle">Compromiso integral</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SECCION # 4 - SERVICIOS OFRECIDOS -->
+
+            <section class="services-section observer-section" obs-id="s-solid">
+
+                <div class="container-flex-row align-center mt-3">
+
+                    <div class="services-details flex-1-1-0">
+
+                        <h5 class="section-subtitle text-primary fade-in-up">
+                            Lo que ofrecemos
+                        </h5>
+
+                        <h2 class="section-title fade-in-up">
+                            Nuestros servicios
+                        </h2>
+
+                        <div class="services-images row-type-1 mt-1 mb-1">
+
+                            <div class="container-service-image fade-in-up">
+                                <img alt="">
+                                <div class="service-image-description">
+                                    <h4 class="item-name">
+                                        Arquitectura
+                                    </h4>
+                                    <p class="item-description">
+                                        Proyectos de arquitectura integrales que unen diseño espacial, viabilidad
+                                        normativa
+                                        y rigurosidad técnica desde la primera idea.
+                                    </p>
+                                    <a href="#" class="atelier-button primary-button fade-in-up">
+                                        Ver Servicio <i class="fa-solid fa-chevron-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="container-service-image fade-in-up">
+                                <img alt="800x800 recomendado">
+                                <div class="service-image-description">
+                                    <h4 class="item-name">
+                                        Construcción
+                                    </h4>
+                                    <p class="item-description">
+                                        Construcción con ejecución en terreno y estricta supervisión técnica para
+                                        garantizar
+                                        fidelidad al diseño, calidad y plazos
+                                    </p>
+                                    <a href="#" class="atelier-button primary-button fade-in-up">
+                                        Ver Servicio <i class="fa-solid fa-chevron-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="services-images row-type-2 mt-1 mb-1">
+
+                            <div class="container-service-image fade-in-up">
+                                <img alt="800x800 recomendado">
+                                <div class="service-image-description">
+                                    <h4 class="item-name">
+                                        Aislación
+                                    </h4>
+                                    <p class="item-description">
+                                        Aislación termoacústica con sistemas de envolvente EIFS y poliuretano para
+                                        eliminar
+                                        la humedad, aislar el ruido y reducir el consumo energético.
+                                    </p>
+                                    <a href="#" class="atelier-button primary-button fade-in-up">
+                                        Ver Servicio <i class="fa-solid fa-chevron-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="container-service-image fade-in-up">
+                                <img alt="">
+                                <div class="service-image-description">
+                                    <h4 class="item-name">
+                                        Consultoría
+                                    </h4>
+                                    <p class="item-description">
+                                        Blindaje y estructuración de expedientes ante la DOM, SEREMI y CBR para asegurar
+                                        la
+                                        viabilidad de tus proyectos.
+                                    </p>
+                                    <a href="#" class="atelier-button primary-button fade-in-up">
+                                        Ver Servicio <i class="fa-solid fa-chevron-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="services-button mt-2 text-center">
+                            <a href="#" class="atelier-button secondary-button fade-in-up">
+                                Nuestros servicios <i class="fa-solid fa-chevron-right"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+
+            </section>
+
+            <!-- SECCION # 5 -PROYECTOS REALIZADOS -->
+
+            <section class="proyects-section observer-section" obs-id="s-solid">
+
+                <div class="container-flex-row align-center">
+
+                    <div class="proyects-details flex-1-1-0">
+
+                        <h5 class="section-subtitle text-secondary fade-in-up">
+                            últimos proyectos
+                        </h5>
+
+                        <h2 class="section-title fade-in-up">
+                            Trabajos recientes
+                        </h2>
+
+                        <div class="proyects-images row-type-1">
+
+                            <div class="container-proyect-image fade-in-up">
+                                <img alt="">
+                                <div class="proyect-image-description">
+                                    <h4 class="item-subtitle">
+                                        Casa llui llui <i class="fa-solid fa-chevron-right"></i>
+                                    </h4>
+                                </div>
+                            </div>
+
+                            <div class="proyects-images column-type-1">
+
+                                <div class="container-proyect-image-column fade-in-up">
+                                    <img alt="">
+                                    <div class="proyect-image-column-description">
+                                        <h4 class="item-subtitle">
+                                            Casa Vargas <i class="fa-solid fa-chevron-right"></i>
+                                        </h4>
+                                    </div>
+                                </div>
+
+                                <div class="container-proyect-image-column fade-in-up">
+                                    <img alt="">
+                                    <div class="proyect-image-column-description">
+                                        <h4 class="item-subtitle">
+                                            Cafetería johnson <i class="fa-solid fa-chevron-right"></i>
+                                        </h4>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="container-proyect-image fade-in-up">
+                                <img alt="">
+                                <div class="proyect-image-description">
+                                    <h4 class="item-subtitle">
+                                        Casa Cubo <i class="fa-solid fa-chevron-right"></i>
+                                    </h4>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="proyects-slider fade-in-up">
+                    <div class="proyect-item">
+                        <a href="#">
+                            <img src="media/images/sample-service-image-1.jpeg" alt="Imagen de proyecto realizado">
+                            <div class="proyect-title">
+                                <h4>Casa llui llui</h4>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="proyect-item">
+                        <a href="#">
+                            <img src="media/images/sample-service-image-1.jpeg" alt="Imagen de proyecto realizado">
+                            <div class="proyect-title">
+                                <h4>Casa Vargas</h4>
+                            </div>
+                        </a>
+
+                    </div>
+                    <div class="proyect-item">
+                        <a href="#">
+                            <img src="media/images/sample-service-image-1.jpeg" alt="Imagen de proyecto realizado">
+                            <div class="proyect-title">
+                                <h4>Cafetería johnson</h4>
+                            </div>
+                        </a>
+
+                    </div>
+                    <div class="proyect-item">
+                        <a href="#">
+                            <img src="media/images/sample-service-image-1.jpeg" alt="Imagen de proyecto realizado">
+                            <div class="proyect-title">
+                                <h4>Casa Cubo</h4>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="proyects-button text-center mt-3">
+                    <a href="#" class="atelier-button secondary-button fade-in-up">
+                        Nuestro portafolio <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                </div>
+
+            </section>
+
+            <!-- SECCION # 6 -TESTIMONIOS -->
+
+            <section class="testimonials-section observer-section" obs-id="s-solid">
+
+                <div class="container-flex-row align-center">
+
+                    <div class="testimonials-details flex-1-1-0">
+
+                        <h5 class="section-subtitle text-primary text-center fade-in-up">
+                            Testimonios
+                        </h5>
+
+                        <h2 class="section-title text-white text-center fade-in-up">
+                            La experiencia de nuestros clientes
+                        </h2>
+
+                        <div class="testimonials-container fade-in-up">
+
+                            <div class="testimonial-item text-center text-secondary bg-white-solid">
+
+                                <div class="text-item-testimonial">
+                                    <i class="fa-solid fa-3x fa-quote-left text-primary"></i>
+
+                                    <p class="item-testimonial">
+                                        Desde la primera visita al terreno fuimos asesorados en todas nuestras ideas, en
+                                        el
+                                        programa solicitado —un quincho y casa del café—, siendo la idea original
+                                        ocuparla
+                                        solo
+                                        los fines de semana. Gracias a que nos acompañaron en todo el proceso, aportando
+                                        nuevas
+                                        ideas que reforzaban las que teníamos, hoy se ha transformado en residencia
+                                        permanente,
+                                        donde esperamos que nietos y familiares nos visiten en nuestro hogar.
+                                    </p>
+                                </div>
+
+
+                                <div class="info-item-testimonial">
+                                    <h5 class="item-author">Luis Díaz</h5>
+                                    <h5 class="item-company">Quincho</h5>
+                                </div>
+
+                            </div>
+
+                            <div class="testimonial-item text-center text-secondary bg-white-solid">
+
+                                <div class="text-item-testimonial">
+                                    <i class="fa-solid fa-3x fa-quote-left text-primary"></i>
+
+                                    <p class="item-testimonial">
+                                        El proyecto siempre se ajustó a todos los entregables acordados, teniendo como
+                                        familia
+                                        el máximo compromiso con el proyecto y la construcción, guiados siempre por el
+                                        equipo
+                                        profesional y muy especialmente por José Rivera, hoy nuestro amigo. La casa es
+                                        más
+                                        de lo
+                                        que esperábamos y creíamos: la arquitectura y la sostenibilidad están presentes,
+                                        atemporal en su diseño.
+                                    </p>
+                                </div>
+
+                                <div class="info-item-testimonial">
+                                    <h5 class="item-author">Javier Torres</h5>
+                                    <h5 class="item-company">Casa Cubo</h5>
+                                </div>
+
+                            </div>
+
+                            <div class="testimonial-item text-center text-secondary bg-white-solid">
+
+                                <div class="text-item-testimonial">
+                                    <i class="fa-solid fa-3x fa-quote-left text-primary"></i>
+
+                                    <p class="item-testimonial">
+                                        No solo entendió nuestro encargo, sino que fue muy profesional al entender
+                                        nuestro
+                                        núcleo familiar con varias propuestas. Nos despejó todas las dudas y la obra
+                                        cumplió
+                                        con
+                                        todo lo previsto. Nos acompañó durante toda la obra, previniendo contratiempos y
+                                        a
+                                        la
+                                        vez realizando gestiones en la DOM, con el condominio Marbella y los servicios.
+                                        Lo solucionaron todo. Gracias.
+                                    </p>
+                                </div>
+
+                                <div class="info-item-testimonial">
+                                    <h5 class="item-author">Michelle Urrutiaguer</h5>
+                                    <h5 class="item-company">Marbella</h5>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="testimonials-slider fade-in-up">
+
+                    <div class="testimonial-item text-center text-secondary bg-white-solid">
+
+                        <div class="text-item-testimonial">
+                            <i class="fa-solid fa-3x fa-quote-left text-primary"></i>
+
+                            <p class="item-testimonial">
+                                Desde la primera visita al terreno fuimos asesorados en todas nuestras ideas, en
+                                el
+                                programa solicitado —un quincho y casa del café—, siendo la idea original
+                                ocuparla
+                                solo
+                                los fines de semana. Gracias a que nos acompañaron en todo el proceso, aportando
+                                nuevas
+                                ideas que reforzaban las que teníamos, hoy se ha transformado en residencia
+                                permanente,
+                                donde esperamos que nietos y familiares nos visiten en nuestro hogar.
+                            </p>
+                        </div>
+
+
+                        <div class="info-item-testimonial">
+                            <h5 class="item-author">Luis Díaz</h5>
+                            <h5 class="item-company">Quincho</h5>
+                        </div>
+
+                    </div>
+
+                    <div class="testimonial-item text-center text-secondary bg-white-solid">
+
+                        <div class="text-item-testimonial">
+                            <i class="fa-solid fa-3x fa-quote-left text-primary"></i>
+
+                            <p class="item-testimonial">
+                                El proyecto siempre se ajustó a todos los entregables acordados, teniendo como
+                                familia
+                                el máximo compromiso con el proyecto y la construcción, guiados siempre por el
+                                equipo
+                                profesional y muy especialmente por José Rivera, hoy nuestro amigo. La casa es
+                                más
+                                de lo
+                                que esperábamos y creíamos: la arquitectura y la sostenibilidad están presentes,
+                                atemporal en su diseño.
+                            </p>
+                        </div>
+
+                        <div class="info-item-testimonial">
+                            <h5 class="item-author">Javier Torres</h5>
+                            <h5 class="item-company">Casa Cubo</h5>
+                        </div>
+
+                    </div>
+
+                    <div class="testimonial-item text-center text-secondary bg-white-solid">
+
+                        <div class="text-item-testimonial">
+                            <i class="fa-solid fa-3x fa-quote-left text-primary"></i>
+
+                            <p class="item-testimonial">
+                                No solo entendió nuestro encargo, sino que fue muy profesional al entender
+                                nuestro
+                                núcleo familiar con varias propuestas. Nos despejó todas las dudas y la obra
+                                cumplió
+                                con
+                                todo lo previsto. Nos acompañó durante toda la obra, previniendo contratiempos y
+                                a
+                                la
+                                vez realizando gestiones en la DOM, con el condominio Marbella y los servicios.
+                                Lo solucionaron todo. Gracias.
+                            </p>
+                        </div>
+
+                        <div class="info-item-testimonial">
+                            <h5 class="item-author">Michelle Urrutiaguer</h5>
+                            <h5 class="item-company">Marbella</h5>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SECCION # 7 - CLIENTES -->
+
+            <section class="clients-section observer-section" obs-id="s-solid">
+
+                <div class="clients-details flex-1-1-0">
+                    <h5 class="section-subtitle text-primary text-left fade-in-up">
+                        Colaboradores y Clientes
+                    </h5>
+
+                    <h2 class="section-title text-secondary text-left fade-in-up">
+                        Quienes confían en nosotros
+                    </h2>
+                </div>
+
+                <div class="clients-slider fade-in-up">
+                    <div class="client-item">
+                        <img alt="Logo de cliente demo">
+                    </div>
+                    <div class="client-item">
+                        <img alt="Logo de cliente demo">
+                    </div>
+                    <div class="client-item">
+                        <img alt="Logo de cliente demo">
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- SECCION # 8 - CONTACTO -->
+
+            <section class="contact-section observer-section" obs-id="s-solid">
+
+                <div class="contact-container container-flex-row align-center text-white">
+
+                    <div class="contact-details flex-1-1-0">
+
+                        <h2 class="section-title fade-in-up">
+                            ¿Tienes un proyecto en mente?
+                        </h2>
+
+                        <p class="section-main-message fade-in-up">
+                            Conversemos sobre cómo hacer realidad tu próximo espacio.
+                        </p>
+
+                    </div>
+
+                    <div class="contact-button flex-1-1-0 text-right">
+
+                        <a href="#" class="atelier-button primary-button fade-in-up">Hablemos de tu proyecto <i
+                                class="fa-solid fa-chevron-right"></i></a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <footer class="bg-secondary-solid">
+
+            <div class="footer-blocks-section display-grid grid-column-3-t1-t1-t2">
+
+                <div class="footer-block">
+                    <div class="footer-logo-company animation-move-to-down">
+                        <img alt="">
+                    </div>
+                    <div class="footer-message text-white animation-move-to-down">
+                        <p>
+                            Evaluemos tu proyecto. Contáctanos de forma rápida y personalizada mediante nuestros canales
+                            de
+                            comunicación.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-block">
+                    <div class="footer-menu display-grid grid-row-5 grid-r-gap-2 text-left animation-move-to-up">
+                        <a class="footer-menu-link" href="#">Inicio</a>
+                        <a class="footer-menu-link" href="#">Nosotros</a>
+                        <a class="footer-menu-link" href="#">Servicios</a>
+                        <a class="footer-menu-link" href="#">Proyectos</a>
+                        <a class="footer-menu-link" href="#">Contáctanos</a>
+                    </div>
+                </div>
+
+                <div class="footer-block">
+                    <div
+                        class="footer-social-media display-grid grid-row-5 grid-r-gap-2 text-left animation-move-to-down">
+                        <p>
+                            Encuéntranos en:
+                        </p>
+                        <a class="footer-social-link" href="#"><i class="fa-brands fa-instagram"></i>
+                            <text>Atelier_3Arq</text></a>
+                        <a class="footer-social-link" href="#"><i class="fa-brands fa-whatsapp"></i> <text>+56 9 3073
+                                3600</text></a>
+                        <a class="footer-social-link" href="#"><i class="fa-solid fa-location-dot"></i> <text>18 N, n°
+                                1624,
+                                ViÑA DEL MAR</text></a>
+                        <a class="footer-social-link" href="#"><i class="fa-regular fa-envelope"></i>
+                            <text>contacto@atelier3arq.cl</text></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-copyright">
+                <h4 class="section-subtitle text-white text-left animation-move-to-right">
+                    Copyright © 2026 Atelier3arq. Todos los derechos reservados.
+                </h4>
+            </div>
+
+        </footer>
+    </div>
+
+    <!-- JQUERY CORE 4.1.0 -->
+    <script src="https://code.jquery.com/jquery-4.1.0.js"
+        integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+
+    <!-- TINY SLIDER -->
+    <script src="node_modules/tiny-slider/dist/min/tiny-slider.js"></script>
+
+    <!-- VARIABLES GLOBALES JS -->
+    <script src="assets/js/custom-scripts/global/global-variables.js"></script>
+
+    <!-- FUNCIONES JS GLOBALES -->
+    <script src="assets/js/custom-scripts/global/global-functions.js"></script>
+
+    <!-- EVENTOS DOM GLOBALES JS -->
+    <script src="assets/js/custom-scripts/global/global-dom-events.js"></script>
+
+    <!-- FUNCIONES OBSERVADOR DE ANIMACIONES JS -->
+    <script src="assets/js/custom-scripts/observers-cores/animation-observer-core.js"></script>
+
+    <!-- FUNCIONES OBSERVADOR DE HEADER JS -->
+    <script src="assets/js/custom-scripts/observers-cores/header-observer-core.js"></script>
+
+    <!-- FUNCIONES JS DE PAGINA - HOME-PAGE-FUNCTIONS JS -->
+    <script src="assets/js/custom-scripts/pages-functions/home-page/home-page-functions.js"></script>
+
+</body>
+
+</html>
