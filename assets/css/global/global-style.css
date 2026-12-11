@@ -31,6 +31,7 @@ body {
 
 .header-top-bar {
   box-shadow: 1px 1px 2px 1px rgba(45, 45, 45, 0.2);
+  backdrop-filter: blur(2px);
 }
 
 /* LISTA DE ELEMENTOS DENTRO DE HEADER INFO */
@@ -67,6 +68,7 @@ ul.header-info-list li:not(:first-child)::before {
   margin-right: 6em;
   margin-top: 2rem;
   margin-bottom: 2rem;
+  padding-bottom: 1rem;
 }
 
 /* LOGO DE LA EMPRESA UBICADO DENTRO DE HEADER NAVIGATION */
@@ -76,7 +78,7 @@ ul.header-info-list li:not(:first-child)::before {
 }
 
 .navigation-logo img {
-  content: url("../../../media/logos/company-logo-test.png");
+  content: url("../../../media/logos/logo-atelier-color-alt.svg");
   max-width: 75%;
   filter: brightness(0) invert(0);
   transition: all 0.5s;
@@ -117,6 +119,31 @@ ul.header-info-list li:not(:first-child)::before {
   background-color: #ffffff;
   box-shadow: 0px 0px 2px 1px rgba(0, 0, 0, 0.2);
   transition: 1s;
+}
+
+a.top-menu-link:focus {
+  border: 0.15rem solid #294df3;
+  outline-offset: 0px;
+  outline: none;
+}
+
+.navigation-top-submenu:has(a.toggle-submenu-parent:focus) {
+  border: 0.15rem solid #294df3;
+  outline-offset: 0px;
+  outline: none;
+}
+
+a.toggle-submenu-parent:focus {
+  border: none;
+  outline-offset: 0px;
+  outline: none;
+}
+
+.navigation-top-submenu:has(a.toggle-submenu-parent:focus)
+  .submenu-icon.toggle-submenu {
+  border: 0.15rem solid #294df3;
+  border-radius: 1rem;
+  padding: 0rem;
 }
 
 /* ENLACES CON SUBMENU E ICONO DENTRO DEL MENU DE NAVEGACION */
@@ -388,7 +415,7 @@ footer .footer-blocks-section {
 
 .footer-block .footer-logo-company img {
   content: url("../../../media/logos/company-logo-test.png");
-  max-width: 40%;
+  max-width: 50%;
   transition: all 0.5s;
 }
 
@@ -402,7 +429,7 @@ footer .footer-blocks-section {
 
 .footer-block .footer-message p {
   font-weight: 300;
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   text-align: left;
 }
 
@@ -421,7 +448,7 @@ footer .footer-blocks-section {
 
 .footer-block .footer-menu-link,
 .footer-block .footer-social-link text {
-  font-size: 0.65rem;
+  font-size: 0.8rem;
 }
 
 .footer-block .footer-social-media {
@@ -432,7 +459,7 @@ footer .footer-blocks-section {
   margin-block-start: 0;
   margin-block-end: 0;
   color: #fff;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 300;
 }
 
@@ -446,4 +473,13 @@ footer .footer-copyright {
   padding-left: 12rem;
   padding-right: 12rem;
   padding-bottom: 1rem;
+}
+
+.footer-copyright .section-subtitle {
+  text-transform: uppercase;
+  font-size: 0.7rem;
+}
+
+a.footer-social-link {
+  height: 15.2px;
 }

@@ -13,16 +13,19 @@ var testimonials_slider = tns({
   items: 1,
   mouseDrag: true,
   center: true,
+  controls: false,
   controlsPosition: "bottom",
   controlsText: ["<", ">"],
-  nav: false,
+  nav: true,
+  navPosition: "bottom",
   speed: 1000,
   autoplay: false,
   autoplayTimeout: 2000,
   autoplayButton: false,
   autoplayButtonOutput: false,
   freezable: false,
-  loop: true
+  loop: true,
+  gutter: 10
 });
 
 /* CARRUSEL DE PROYECTOS REALIZADOS */
@@ -32,18 +35,20 @@ var proyects_slider = tns({
   items: 1,
   mouseDrag: true,
   center: true,
+  controls: false,
   controlsPosition: "bottom",
   controlsText: ["<", ">"],
-  nav: false,
+  nav: true,
+  navPosition: "bottom",
   speed: 1000,
   autoplay: false,
   autoplayTimeout: 2000,
   autoplayButton: false,
   autoplayButtonOutput: false,
   freezable: false,
-  loop: true
+  loop: true,
+  gutter: 20
 });
-
 
 /* CARRUSEL DE CLIENTES */
 
@@ -52,6 +57,7 @@ var clients_slider = tns({
   items: 3,
   mouseDrag: true,
   center: true,
+  controls: false,
   controlsPosition: "bottom",
   controlsText: ["<", ">"],
   nav: false,
@@ -78,6 +84,6 @@ var clients_slider = tns({
       edgePadding: 5,
       gutter: 50,
       items: 2,
-    }
+    },
   },
 });

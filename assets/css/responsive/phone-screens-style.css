@@ -108,6 +108,14 @@
   }
 
   /****************************************
+  =========TINY SLIDER - ESTILOS===========
+  ****************************************/
+
+  .tns-nav > .tns-nav-active {
+    background: #ff8200;
+  }
+
+  /****************************************
   =========RESPONSIVE MENU - ESTILOS=========
   ****************************************/
 
@@ -310,6 +318,13 @@
     display: none;
   }
 
+  .services-images img {
+    object-fit: initial;
+    object-position: initial;
+    display: initial;
+    height: auto;
+  }
+
   /**************************************************
           SECCION # 5 - PROYECTOS REALIZADOS - ESTILOS
   ***************************************************/
@@ -378,11 +393,11 @@
   }
 
   .testimonials-slider {
-    display: block;
+    display: inherit;
   }
 
   .testimonials-section .tns-outer {
-    display: block;
+    display: initial;
   }
 
   .testimonials-section .tns-controls {
@@ -406,6 +421,17 @@
   .info-item-testimonial .item-author,
   .info-item-testimonial .item-company {
     font-size: 0.9rem;
+  }
+
+  .testimonial-item {
+    padding: 1rem;
+    width: calc(19.3%) !important;
+    padding-right: 38px !important;
+    margin-left: 0.6rem !important;
+  }
+
+  .testimonial-item:hover {
+    transform: none;
   }
 
   /******************************************
@@ -495,5 +521,9 @@
     font-size: 0.85rem;
     text-transform: none;
     font-weight: 300;
+  }
+
+  a.footer-social-link {
+    height: auto;
   }
 }

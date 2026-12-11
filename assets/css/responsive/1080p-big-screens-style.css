@@ -77,7 +77,7 @@
   ***********************************************/
 
   .welcome-section {
-    margin-top: -15rem;
+    margin-top: -16rem;
     min-height: 600px;
     align-content: end;
   }
@@ -166,14 +166,6 @@
     margin-top: 1.4rem;
   }
 
-  .services-images img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-  }
-
   .services-images.row-type-1 div:first-child .service-image-description,
   .services-images.row-type-2 div:last-child .service-image-description {
     width: 95.6%;
@@ -194,6 +186,14 @@
     font-size: 1.5rem;
   }
 
+  .container-service-image {
+    height: 400px;
+  }
+
+  .services-button.mt-2 {
+    margin-top: 5rem;
+  }
+
   /**************************************************
           SECCION # 5 - PROYECTOS REALIZADOS - ESTILOS
   ***************************************************/
@@ -208,15 +208,6 @@
 
   .container-proyect-image-column {
     height: 291px;
-  }
-
-  .proyects-images.row-type-1 img,
-  .proyects-images.column-type-1 img {
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    width: 100%;
-    height: 100%;
   }
 
   .proyects-images.column-type-1 {
@@ -263,12 +254,16 @@
     padding-bottom: 6.5rem !important;
   }
 
+  .testimonial-item {
+    padding: 2rem;
+  }
+
   .text-item-testimonial .fa-3x {
     font-size: 4.5em;
   }
 
   .item-testimonial {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
   }
 
   .info-item-testimonial .item-author,
@@ -276,8 +271,12 @@
     font-size: 1.3rem;
   }
 
+  .info-item-testimonial {
+    height: calc(70%);
+  }
+
   .testimonial-item {
-    height: 710px;
+    height: 550px;
   }
 
   /******************************************
@@ -347,7 +346,7 @@
 
   .footer-block .footer-menu-link,
   .footer-block .footer-social-link text {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
   }
 
   .footer-block a.footer-social-link {
@@ -359,14 +358,22 @@
   }
 
   .footer-block .footer-social-media p {
-    font-size: 1.6rem;
+    font-size: 1.25rem;
   }
 
   .footer-copyright {
     border-bottom: 0.1rem solid #2d2d2d;
   }
 
+  .footer-copyright .section-subtitle {
+    font-size: 1rem;
+  }
+
   .footer-copyright h4 {
     font-size: 1.2rem;
+  }
+
+  a.footer-social-link {
+    height: auto;
   }
 }
