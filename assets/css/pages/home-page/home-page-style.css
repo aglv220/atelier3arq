@@ -43,12 +43,12 @@
   max-width: 20%;
   border-radius: 0.5rem;
   box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.2);
-  filter: grayscale(100%);
+  /* filter: grayscale(100%); */
   transition: all 0.5s;
 }
 
 .group-images-presentation .image-presentation-container img:hover {
-  filter: grayscale(0%);
+  /* filter: grayscale(0%); */
   transform: translateX(-2vh);
 }
 
@@ -73,14 +73,6 @@
   margin-left: 12rem;
   margin-top: -2rem;
   z-index: 1;
-}
-
-.image-1-presentation {
-  content: url("../../../../media/images/casa-moderna-demo.jpg");
-}
-
-.image-2-presentation {
-  content: url("../../../../media/images/casa-urbana-demo.jpg");
 }
 
 /**===|| SECCIÓN # 3 : RESUMEN DE TRAYECTORIA DE TRABAJO ||===**/
@@ -125,20 +117,19 @@
   color: inherit;
 }
 
-.services-images.row-type-1 {
+.services-images.service-row {
   display: grid;
-  grid-template-columns: 60% 40%;
-  gap: 0px 1.5rem;
+  gap: 0px 1rem;
   justify-content: center;
   align-items: center;
 }
 
-.services-images.row-type-2 {
-  display: grid;
+.service-row.row-type-1 {
+  grid-template-columns: 60% 40%;
+}
+
+.service-row.row-type-2 {
   grid-template-columns: 40% 60%;
-  gap: 0px 1.3rem;
-  justify-content: center;
-  align-items: center;
 }
 
 .services-images div {
@@ -157,15 +148,17 @@
   position: absolute;
   left: 0;
   top: 0;
+  max-width: 100%;
   transition: all 0.5s;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
 .service-image-description {
-  background: linear-gradient(
-    0deg,
-    rgba(45, 45, 45, 0.8) 0%,
-    rgba(255, 255, 255, 0.01) 100%
-  );
+  background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(255 255 255 / 10%) 100%);
   color: #fff;
   text-shadow: 1px 2px 0px #000000;
   z-index: 100;
@@ -190,21 +183,8 @@
   text-shadow: 1px 2px 0px #ae5b02;
 }
 
-.services-images.row-type-1 div:first-child img,
-.services-images.row-type-2 div:last-child img {
-  content: url("../../../../media/images/sample-service-image-1.jpeg");
-  max-width: 100%;
-}
-
-.services-images.row-type-1 div:last-child img,
-.services-images.row-type-2 div:first-child img {
-  content: url("../../../../media/images/sample-service-image-3.jpg");
-  max-width: 97%;
-}
-
 .services-images.row-type-1 div:last-child .service-image-description,
 .services-images.row-type-2 div:first-child .service-image-description {
-  max-width: 90%;
   height: 88%;
 }
 
@@ -223,14 +203,6 @@
 
 .service-image-description .atelier-button {
   display: none;
-}
-
-.services-images img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  display: block;
 }
 
 /**===|| SECCIÓN # 5 : PROYECTOS ||===**/
@@ -264,11 +236,7 @@
 }
 
 .proyect-image-description {
-  background: linear-gradient(
-    0deg,
-    rgba(45, 45, 45, 0.8) 0%,
-    rgba(255, 255, 255, 0.01) 100%
-  );
+  background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(255 255 255 / 10%) 100%);
   color: #fff;
   text-shadow: 1px 2px 0px #000000;
   z-index: 100;
@@ -282,7 +250,6 @@
 }
 
 .proyects-images.row-type-1 img {
-  content: url("../../../../media/images/sample-service-image-2.jpeg");
   max-width: 100%;
 }
 
@@ -312,11 +279,7 @@
 }
 
 .proyect-image-column-description {
-  background: linear-gradient(
-    0deg,
-    rgba(45, 45, 45, 0.8) 0%,
-    rgba(255, 255, 255, 0.01) 100%
-  );
+  background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(255 255 255 / 10%) 100%);
   color: #fff;
   text-shadow: 1px 2px 0px #000000;
   z-index: 100;
@@ -338,7 +301,6 @@
 }
 
 .proyects-images.column-type-1 img {
-  content: url("../../../../media/images/sample-service-image-1.jpeg");
   max-width: 100%;
 }
 
@@ -384,7 +346,12 @@
   grid-template-columns: 1fr 1fr 1fr;
   gap: 0px 1rem;
   justify-content: center;
-  align-items: center;
+  align-items: start;
+  padding-top: 2rem;
+}
+
+.testimonial-paragraph {
+  font-size: 0.85rem;
 }
 
 .testimonial-item {
@@ -398,6 +365,10 @@
 .testimonial-item:hover {
   cursor: pointer;
   transform: scale(1.05);
+}
+
+.testimonials-details {
+  margin-bottom: -10rem;
 }
 
 .text-item-testimonial {

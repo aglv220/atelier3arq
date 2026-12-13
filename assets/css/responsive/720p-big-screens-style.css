@@ -20,6 +20,18 @@
     align-content: end;
   }
 
+  /**************************************************
+          SECCION # 5 - PROYECTOS REALIZADOS - ESTILOS
+  ***************************************************/
+
+  .proyect-image-description {
+    width: 88%;
+  }
+
+  .proyect-image-column-description {
+    width: 90.3%;
+  }
+
   /******************************************
           SECCION # 6 - TESTIMONIOS - ESTILOS
   ******************************************/
@@ -34,7 +46,7 @@
   }
 
   .testimonials-details {
-    margin-bottom: -7rem;
+    margin-bottom: -8rem;
   }
 
   .testimonial-item {
@@ -42,7 +54,7 @@
     height: 60%;
   }
 
-  .item-testimonial {
+  .testimonial-paragraph {
     font-size: 0.85rem;
   }
 
@@ -53,6 +65,14 @@
 
   .info-item-testimonial {
     margin-bottom: 3rem;
+  }
+
+  /******************************************
+          SECCION # 8 - CONTACTO - ESTILOS
+  ******************************************/
+
+  .contact-section .section-title {
+    font-size: 1.5rem;
   }
 
   /***********************************************

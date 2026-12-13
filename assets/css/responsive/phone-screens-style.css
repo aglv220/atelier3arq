@@ -264,7 +264,6 @@
 
   .services-images div {
     text-align: left;
-    height: auto !important;
   }
 
   .container-service-image {
@@ -274,6 +273,7 @@
     border-bottom-left-radius: 0.55rem;
     border-bottom-right-radius: 0.55rem;
     box-shadow: 0px 3px 0px 0px rgba(45, 45, 45, 0.1);
+    height: auto;
   }
 
   .services-images img {
@@ -294,16 +294,12 @@
     text-shadow: none;
   }
 
-  .services-images.row-type-1 div:last-child img,
-  .services-images.row-type-2 div:first-child img {
-    max-width: 100%;
-  }
-
   .service-image-description {
     background: transparent;
     color: #000000;
     text-shadow: none;
     position: inherit;
+    height: auto !important;
   }
 
   .service-image-description .atelier-button {
@@ -311,15 +307,25 @@
     width: 90%;
   }
 
+  .service-image-description .item-description {
+    font-weight: 350;
+  }
+
   .services-button {
     display: none;
   }
 
-  .services-images img {
-    object-fit: initial;
-    object-position: initial;
-    display: initial;
-    height: auto;
+  .service-image-photo {
+    width: 100%;
+    height: 250px !important;
+  }
+
+  .service-image-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
   }
 
   /**************************************************
@@ -411,7 +417,7 @@
     text-align: left;
   }
 
-  p.item-testimonial {
+  p.testimonial-paragraph {
     font-size: 1rem;
   }
 
@@ -429,6 +435,10 @@
 
   .testimonial-item:hover {
     transform: none;
+  }
+
+  .testimonials-details {
+    margin-bottom: 0rem;
   }
 
   /******************************************

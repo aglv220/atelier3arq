@@ -158,7 +158,6 @@
 
   .services-images.row-type-1 div:last-child .service-image-description,
   .services-images.row-type-2 div:first-child .service-image-description {
-    max-width: 92%;
     height: 92.3%;
   }
 
@@ -242,7 +241,11 @@
     font-size: 5em;
   }
 
-  .item-testimonial {
+  .testimonials-details {
+    margin-bottom: 1.5rem;
+  }
+
+  .testimonial-paragraph {
     font-size: 1.6rem;
   }
 
