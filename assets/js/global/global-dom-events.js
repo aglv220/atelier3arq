@@ -52,7 +52,9 @@ $(document).ready(function () {
     }, 500);
   });
 
-  $(CLASS_togicn_parentsm).on("click", function () {
+  // EVENTO: CLICK A BOTON - PARENT TOGGLE PARA ABRIR SUBMENU TOP BAR NAV
+
+  /*$(CLASS_togicn_parentsm).on("click", function () {
     var tooglesm_parent = $(this);
     var tooglesm_elem = tooglesm_parent.next();
     var submenu_list = tooglesm_elem.next();
@@ -64,7 +66,7 @@ $(document).ready(function () {
     setTimeout(() => {
       GBL_status_submenu_clicked = false;
     }, 500);
-  });
+  });*/
 
   // EVENTO: CLICK A BOTON - TOOGLE ICON PARA ABRIR SUBMENU DE MENU RESPONSIVO
 

@@ -1,0 +1,69 @@
+/****** CSS PARA RESPONSIVIDAD ******/
+
+/*============================================================================*/
+/************** VISTA PARA PANTALLAS GRANDES O MEDIANAS HD 720P **************/
+/*===========================================================================*/
+
+@media (min-width: 1024px) and (max-height: 650px) {
+  /***********************************************
+  ==========HOME-PAGE SECCIONES - ESTILOS=========
+  ***********************************************/
+  /* SECCIONES DE HOME-PAGE [PAGINA PRINCIPAL] */
+
+  /***********************************************
+          SECCION # 1 - BIENVENIDA - ESTILOS
+  ***********************************************/
+
+  .welcome-section {
+    margin-top: -24rem;
+    min-height: 500px;
+    align-content: end;
+  }
+
+  /******************************************
+          SECCION # 6 - TESTIMONIOS - ESTILOS
+  ******************************************/
+
+  .testimonials-section {
+    padding-bottom: 0rem !important;
+  }
+
+  .testimonials-container {
+    align-items: start;
+    padding-top: 1.5rem;
+  }
+
+  .testimonials-details {
+    margin-bottom: -7rem;
+  }
+
+  .testimonial-item {
+    padding: 1.5rem;
+    height: 60%;
+  }
+
+  .item-testimonial {
+    font-size: 0.85rem;
+  }
+
+  .info-item-testimonial .item-author,
+  .info-item-testimonial .item-company {
+    font-size: 0.75rem;
+  }
+
+  .info-item-testimonial {
+    margin-bottom: 3rem;
+  }
+
+  /***********************************************
+  ========FOOTER - PIE DE PAGINA - ESTILOS=======
+  ***********************************************/
+
+  .footer-block .footer-logo-company img {
+    max-width: 75%;
+  }
+
+  .footer-block .footer-message p {
+    font-size: 0.8rem;
+  }
+}

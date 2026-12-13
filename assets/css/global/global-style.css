@@ -17,6 +17,21 @@ body {
   margin: auto;
 }
 
+footer {
+  width: 100%;
+}
+
+/****************************************
+===========BODY HTML - ESTILOS===========
+****************************************/
+
+.body-container section {
+  padding-top: 2rem;
+  padding-left: 12rem;
+  padding-right: 12rem;
+  padding-bottom: 4rem;
+}
+
 /****************************************
 ========HEADER TOP BAR - ESTILOS========
 ****************************************/
@@ -121,12 +136,14 @@ ul.header-info-list li:not(:first-child)::before {
   transition: 1s;
 }
 
+/* FOCUS SOBRE ELEMENTOS DE MENU SUPERIOR - TOP-BAR */
+
 a.top-menu-link:focus {
   border: 0.15rem solid #294df3;
   outline-offset: 0px;
   outline: none;
 }
-
+/*
 .navigation-top-submenu:has(a.toggle-submenu-parent:focus) {
   border: 0.15rem solid #294df3;
   outline-offset: 0px;
@@ -144,7 +161,7 @@ a.toggle-submenu-parent:focus {
   border: 0.15rem solid #294df3;
   border-radius: 1rem;
   padding: 0rem;
-}
+}*/
 
 /* ENLACES CON SUBMENU E ICONO DENTRO DEL MENU DE NAVEGACION */
 
@@ -232,6 +249,13 @@ a.toggle-submenu-parent:focus {
   padding: 1.5rem 0rem 1.5rem 0rem;
 }
 
+.responsive-menu-toggle .toggle-menu-button {
+  color: #fff;
+  font-size: 2.5rem;
+  display: block;
+  padding: 1.5rem 0rem 0.5rem 0rem;
+}
+
 .toggle-menu-button span {
   display: block;
   width: 2.5rem;
@@ -254,8 +278,12 @@ a.toggle-submenu-parent:focus {
   padding-left: 2rem;
 }
 
+.responsive-menu-image a {
+  display: flex;
+}
+
 .responsive-menu-image img {
-  content: url("../../../media/logos/company-logo-test.png");
+  content: url("../../../media/logos/logo-atelier-color-alt.svg");
   max-width: 40%;
   filter: brightness(0) invert(1);
   transition: all 0.5s;
@@ -266,7 +294,7 @@ a.toggle-submenu-parent:focus {
 }
 
 .responsive-menu-icon {
-  font-size: 2.5rem;
+  margin-right: 0rem;
   color: #000000;
   cursor: pointer;
 }
@@ -294,10 +322,6 @@ a.toggle-submenu-parent:focus {
   padding-bottom: 1rem;
 }
 
-.top-menu-responsive.show-menu {
-  display: none;
-}
-
 .top-menu-responsive li::marker {
   content: none;
 }
@@ -323,12 +347,11 @@ a.toggle-submenu-parent:focus {
 }
 
 .top-menu-responsive.show-menu {
-  /* ANIMACION DE MENU RESPONSIVO - ANIMACION HACIA ABAJO */
+  display: none;
   animation: move-to-down-animation 0.5s;
 }
 
 .top-menu-responsive.hide-menu {
-  /* ANIMACION DE MENU RESPONSIVO - ANIMACION OPACIDAD INVERTIDA */
   animation: gradual-opacity-to-0-animation 0.5s ease forwards;
 }
 
@@ -356,7 +379,6 @@ a.toggle-submenu-parent:focus {
   padding-bottom: 0rem;
   padding-left: 0rem;
   padding-right: 0.65rem;
-  /*transition: all 0.5s;*/
 }
 
 .navigation-responsive-submenu-list.display-grid {
@@ -388,23 +410,8 @@ a.toggle-submenu-parent:focus {
 }
 
 /****************************************
-===========BODY HTML - ESTILOS===========
-****************************************/
-
-.body-container section {
-  padding-top: 2rem;
-  padding-left: 12rem;
-  padding-right: 12rem;
-  padding-bottom: 4rem;
-}
-
-/****************************************
 =========FOOTER BLOCKS - ESTILOS=========
 ****************************************/
-
-footer {
-  width: 100%;
-}
 
 footer .footer-blocks-section {
   padding-top: 5rem;
@@ -414,7 +421,7 @@ footer .footer-blocks-section {
 }
 
 .footer-block .footer-logo-company img {
-  content: url("../../../media/logos/company-logo-test.png");
+  content: url("../../../media/logos/logo-atelier-color-alt.svg");
   max-width: 50%;
   transition: all 0.5s;
 }
@@ -467,6 +474,8 @@ footer .footer-blocks-section {
 .footer-block .footer-social-link:hover {
   color: #ff8200;
 }
+
+/* FOOTER COPYRIGHT */
 
 footer .footer-copyright {
   padding-top: 2rem;

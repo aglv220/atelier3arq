@@ -120,6 +120,11 @@
 
 /**===|| SECCIÓN # 4 : SERVICIOS ||===**/
 
+.link-service {
+  text-decoration: none;
+  color: inherit;
+}
+
 .services-images.row-type-1 {
   display: grid;
   grid-template-columns: 60% 40%;
@@ -229,6 +234,11 @@
 }
 
 /**===|| SECCIÓN # 5 : PROYECTOS ||===**/
+
+.link-proyect {
+  text-decoration: none;
+  color: inherit;
+}
 
 .proyects-images.row-type-1 {
   display: grid;

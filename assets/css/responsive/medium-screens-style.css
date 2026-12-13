@@ -4,7 +4,287 @@
 /************************** VISTA PARA PANTALLAS MEDIANAS *******************/
 /*===================================================================================*/
 
-@media (min-width: 1500px) {
-  /************ HOME PAGE / FRONT PAGE STYLES **************/
-  
+@media (min-width: 600px) and (max-width: 1000px) {
+  /****************************************
+  =========HEADER WEBSITE - ESTILOS=========
+  ****************************************/
+
+  .header-navigation {
+    margin-top: 0rem !important;
+    padding-top: 1rem;
+  }
+
+  .header-top-bar {
+    box-shadow: 1px 1px 2px 1px rgba(45, 45, 45, 0.2);
+  }
+
+  .header-info {
+    display: none;
+  }
+
+  /****************************************
+  =======NAVIGATION MENU - ESTILOS=========
+  ****************************************/
+
+  .navigation-top-menu {
+    display: none;
+  }
+
+  .navigation-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    animation: move-to-up-animation 0.5s;
+  }
+
+  .navigation-logo {
+    display: flex;
+    justify-content: start;
+    max-width: 100%;
+  }
+
+  .navigation-logo img {
+    max-width: 100%;
+  }
+
+  .navigation-logo a {
+    display: flex;
+  }
+
+  /****************************************
+  =========RESPONSIVE MENU - ESTILOS=========
+  ****************************************/
+
+  .responsive-menu-icon {
+    font-size: 5rem;
+  }
+
+  .top-menu-responsive.show-menu {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .responsive-menu-image img {
+    max-width: 25%;
+  }
+
+  .top-menu-responsive ul {
+    padding-bottom: 2rem;
+  }
+
+  .top-menu-responsive li {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  .top-menu-responsive li a {
+    font-size: 0.8rem;
+  }
+
+  .responsive-navigation-submenu {
+    grid-template-columns: 0.5fr 1fr;
+  }
+
+  /***********************************************
+  ==========HOME-PAGE SECCIONES - ESTILOS=========
+  ***********************************************/
+  /* SECCIONES DE HOME-PAGE [PAGINA PRINCIPAL] */
+
+  .body-container section {
+    padding-top: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  /***********************************************
+          SECCION # 1 - BIENVENIDA - ESTILOS
+  ***********************************************/
+
+  .welcome-section {
+    margin-top: -13.6rem;
+  }
+
+  /***********************************************
+          SECCION # 2 - SOBRE NOSOTROS - ESTILOS
+  ***********************************************/
+
+  .about-section {
+    padding-top: 0rem !important;
+    padding-bottom: 5rem !important;
+  }
+
+  .group-images-presentation .image-presentation-container:first-child img {
+    margin-top: -9rem;
+  }
+
+  .group-images-presentation .image-presentation-container:last-child img {
+    margin-left: 8rem;
+    margin-top: 1rem;
+  }
+
+  .group-images-presentation
+    .image-presentation-container
+    .image-1-presentation {
+    max-width: 26%;
+  }
+
+  .group-images-presentation
+    .image-presentation-container
+    .image-2-presentation {
+    max-width: 25%;
+  }
+
+  /****************************************************************
+          SECCION # 3 - RESUMEN DE TRAYECTORIA DE TRABAJO - ESTILOS
+  *****************************************************************/
+
+  .workresume-section {
+    padding-top: 0.1rem !important;
+    padding-bottom: 2.9rem !important;
+  }
+
+  .workresume-details {
+    padding-right: 5rem;
+  }
+
+  .stadistic-resume .item-title-bolder {
+    font-size: 1.6rem;
+  }
+
+  .stadistic-resume .item-subtitle {
+    font-size: 0.6rem;
+  }
+
+  /**************************************************
+          SECCION # 4 - SERVICIOS OFRECIDOS - ESTILOS
+  ***************************************************/
+
+  .services-details {
+    padding-left: 0.65rem;
+    padding-right: 0.65rem;
+  }
+
+  .services-images.row-type-1 div:last-child .service-image-description,
+  .services-images.row-type-2 div:first-child .service-image-description {
+    max-width: 85.5%;
+  }
+
+  /**************************************************
+          SECCION # 5 - PROYECTOS REALIZADOS - ESTILOS
+  ***************************************************/
+
+  .proyects-section {
+    padding-bottom: 4rem !important;
+  }
+
+  .proyect-image-description {
+    width: 85.4%;
+  }
+
+  .proyect-image-column-description {
+    width: 88%;
+  }
+
+  /******************************************
+          SECCION # 6 - TESTIMONIOS - ESTILOS
+  ******************************************/
+
+  .testimonials-section {
+    padding-top: 3rem !important;
+    padding-bottom: 0rem !important;
+  }
+
+  .testimonials-container {
+    align-items: start;
+    padding-top: 1.5rem;
+  }
+
+  .testimonials-details {
+    margin-bottom: -11.5rem;
+  }
+
+  .testimonial-item {
+    padding: 1.25rem;
+    height: 55%;
+  }
+
+  .item-testimonial {
+    font-size: 0.8rem;
+  }
+
+  .info-item-testimonial .item-author,
+  .info-item-testimonial .item-company {
+    font-size: 0.7rem;
+  }
+
+  .info-item-testimonial {
+    margin-bottom: 0rem;
+  }
+
+  /******************************************
+          SECCION # 7 - CLIENTES - ESTILOS
+  ******************************************/
+
+  .clients-section {
+    padding-top: 3rem !important;
+    padding-bottom: 1rem !important;
+  }
+
+  .clients-details .section-subtitle {
+    color: #000;
+  }
+
+  /******************************************
+          SECCION # 8 - CONTACTO - ESTILOS
+  ******************************************/
+
+  .contact-section {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  .contact-section .section-title {
+    font-size: 1rem;
+  }
+
+  /***********************************************
+  ========FOOTER - PIE DE PAGINA - ESTILOS=======
+  ***********************************************/
+
+  footer .footer-blocks-section {
+    padding: 3rem 2rem 1rem 2rem;
+  }
+
+  .footer-block .footer-logo-company img {
+    max-width: 75%;
+  }
+
+  .footer-block .footer-message p {
+    font-size: 0.65rem;
+  }
+
+  .footer-block .footer-social-media p {
+    font-size: 0.65rem;
+  }
+
+  a.footer-social-link {
+    font-size: 0.75rem;
+  }
+
+  .footer-block .footer-menu-link,
+  .footer-block .footer-social-link text {
+    font-size: 0.65rem;
+  }
+
+  footer .footer-copyright {
+    padding-top: 1rem;
+    padding-left: 2rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  .footer-copyright .section-subtitle {
+    font-size: 0.55rem;
+  }
 }
