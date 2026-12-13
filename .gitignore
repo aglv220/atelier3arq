@@ -1,2 +1,8 @@
 # Ignorar la carpeta node_modules
 node_modules
+.env
+*.log
+
+
+# Archivos del sistema o editor
+.DS_Store
