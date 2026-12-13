@@ -372,11 +372,25 @@
     padding: 0.1rem 1rem 0.1rem 1rem;
     border-top-right-radius: 0.8rem;
     border-top: 0.01rem solid rgb(98 98 98 / 30%);
+    border-bottom: 0.01rem solid #fff;
     border-right: 0.01rem solid rgb(98 98 98 / 30%);
   }
 
   .proyect-title h4 {
     text-transform: uppercase;
+  }
+
+  .proyect-photo {
+    width: 100%;
+    height: 260px !important;
+  }
+
+  .proyect-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
   }
 
   .proyects-button.mt-3 {
