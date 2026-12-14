@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Atelier3Arq</title>
+
+    <!-- FAVICON DE LA WEB -->
+     
+    <link rel="shortcut icon" href="media/favicon/favicon.svg" type="image/x-icon">
+
+    <!-- FONT FAMILY MONTSERRAT - GOOGLE APIS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- FUENTES - PAQUETE DE ICONOS SVG -->
+
+    <script src="https://kit.fontawesome.com/aa763a1e2c.js" crossorigin="anonymous"></script>
+
+    <!-- FUENTES - PAQUETE DE ICONOS MATERIAL DESIGN GOOGLE -->
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+    <!-- HOJA DE ESTILOS - PAQUETE ADICIONAL DE ICONOS -->
+
+    <link rel="stylesheet" href="assets/css/icons/custom-icons.min.css">
+
+    <!-- HOJA DE ESTILOS - ANIMACIONES DE LA WEB -->
+
+    <link rel="stylesheet" href="assets/css/global/web-animations.css">
+
+    <!-- HOJA DE ESTILOS - CLASES CSS GENERALES -->
+
+    <link rel="stylesheet" href="assets/css/global/css-classes.css">
+
+    <!-- HOJA DE ESTILOS - HOMEPAGE CSS -->
+
+    <link rel="stylesheet" href="assets/css/pages/home-page/home-page-style.css">
+
+    <!-- HOJA DE ESTILOS - CSS GLOBAL PARA TODAS LAS PAGINAS -->
+
+    <link rel="stylesheet" href="assets/css/global/global-style.css">
+
+    <!-- COMPLEMENTO CSS - TINY SLIDER -->
+
+    <link rel="stylesheet" href="assets/plugins/tiny-slider/css/tiny-slider.css">
+
+    <!--########### HOJA DE ESTILOS - ESTILOS RESPONSIVOS POR TAMAÑO DE PANTALLA ###########-->
+
+    <!-- PANTALLAS PEQUEÑAS -->
+
+    <link rel="stylesheet" href="assets/css/responsive/small-screens-style.css">
+
+    <!-- PANTALLAS MEDIANAS -->
+
+    <link rel="stylesheet" href="assets/css/responsive/medium-screens-style.css">
+
+    <!-- PANTALLAS GRANDES - 1440P (2K MAC) - 2560 X 1440 -->
+
+    <link rel="stylesheet" href="assets/css/responsive/1440p-big-screens-style.css">
+
+    <!-- PANTALLAS GRANDES - 1080P - 1920 X 1080 -->
+
+    <link rel="stylesheet" href="assets/css/responsive/1080p-big-screens-style.css">
+
+    <!-- PANTALLAS GRANDES / MEDIANAS - 720P - 1280 X 720 APROX -->
+
+    <link rel="stylesheet" href="assets/css/responsive/720p-big-screens-style.css">
+
+    <!-- PANTALLAS DE CELULAR -->
+
+    <link rel="stylesheet" href="assets/css/responsive/phone-screens-style.css">
+
+    <!--########### HOJA DE ESTILOS - PRELOAD SPINNER CARGA DE PÁGINA ###########-->
+
+    <link rel="stylesheet" href="assets/css/global/preload.min.css">
+
+    <!-- SCRIPT JS - VALIDACIÓN DE CARACTERES -->
+    <script src="assets/js/validation/characters-validation.js"></script>
+
+</head>
+
+<body class="mobile-layout">
+
+    <header class="header-website">
+
+        <div class="header-top-bar bg-gray-transparent-06">
+
+            <div class="header-info">
+
+                <ul class="header-info-list fade-in-up">
+                    <li>Arquitectura</li>
+                    <li>Construcción</li>
+                    <li>Aislación</li>
+                    <li>Consultoría</li>
+                </ul>
+
+            </div>
+
+            <div class="header-navigation">
+
+                <div class="navigation-logo fade-in-right">
+                    <a href="#">
+                        <img alt="Logotipo principal de la empresa">
+                    </a>
+                </div>
+
+                <nav class="navigation-toggle">
+
+                    <div class="responsive-menu-icon">
+                        <button class="toggle-menu-button" aria-label="Abrir menú" onclick="toggle_responsive_menu()">
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+
+                </nav>
+
+                <div class="navigation-top-menu fade-in-left">
+
+                    <a href="#" class="top-menu-link">Inicio</a>
+
+                    <a href="#" class="top-menu-link">Nosotros</a>
+
+                    <div class="navigation-top-submenu">
+
+                        <a href="#" class="toggle-submenu-parent">Servicios</a>
+
+                        <div class="submenu-icon toggle-submenu">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+
+                        <div class="navigation-top-submenu-list display-none">
+
+                            <a href="#" class="top-submenu-link">Arquitectura</a>
+
+                            <a href="#" class="top-submenu-link">Construcción</a>
+
+                            <a href="#" class="top-submenu-link">Aislación</a>
+
+                            <a href="#" class="top-submenu-link">Consultoría</a>
+
+                        </div>
+
+                    </div>
+
+                    <a href="#" class="top-menu-link">Proyectos</a>
+
+                    <a href="#" class="top-menu-link">Contáctanos</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- LISTA DE NAVEGACION PARA MOVILES OCULTA -->
+
+        <div class="top-menu-responsive">
+
+            <div class="responsive-menu-toggle">
+                <button class="toggle-menu-button" aria-label="Abrir menú" onclick="toggle_responsive_menu()">
+                    &times;
+                </button>
+            </div>
+
+            <div class="responsive-menu-image">
+                <a href="#">
+                    <img alt="Logo de menú responsivo">
+                </a>
+            </div>
+
+            <ul>
+                <li>
+                    <a class="responsive-menu-link" href="#">Inicio</a>
+                </li>
+                <li>
+                    <a class="responsive-menu-link" href="#">Nosotros</a>
+                </li>
+                <li>
+                    <div class="responsive-navigation-submenu">
+
+                        <a class="responsive-menu-link toggle-responsive-parent-submenu" href="#">Servicios</a>
+
+                        <div class="responsive-submenu-icon toggle-responsive-submenu">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+
+                        <div class="navigation-responsive-submenu-list display-none">
+
+                            <a href="#" class="responsive-submenu-link">Arquitectura</a>
+
+                            <a href="#" class="responsive-submenu-link">Construcción</a>
+
+                            <a href="#" class="responsive-submenu-link">Aislación</a>
+
+                            <a href="#" class="responsive-submenu-link">Consultoría</a>
+
+                        </div>
+
+                    </div>
+                </li>
+                <li>
+                    <a class="responsive-menu-link" href="#">Proyectos</a>
+                </li>
+                <li>
+                    <a class="responsive-menu-link" href="#">Contáctanos</a>
+                </li>
+            </ul>
+
+        </div>
+
+    </header>
+
+    <div class="website-scroll">
+
+        <div class="body-container">
+
+
+
+        </div>
+
+        <div class="spinner-container display-none">
+            <div class="spinner">
+                <img class="company-logo-spinner" src="media/logos/logo-atelier-color-alt.svg">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+            </div>
+        </div>
+
+        <footer class="bg-secondary-solid" obs-id="s-solid">
+
+            <div class="footer-blocks-section display-grid grid-column-3-t1-t1-t2">
+
+                <div class="footer-block ">
+                    <div class="footer-logo-company fade-in-up">
+                        <img alt="">
+                    </div>
+                    <div class="footer-message text-white fade-in-up">
+                        <p>
+                            Evaluemos tu proyecto. Contáctanos de forma rápida y personalizada mediante nuestros canales
+                            de
+                            comunicación.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-block">
+                    <div class="footer-menu display-grid grid-row-5 grid-r-gap-2 text-left fade-in-up">
+                        <a class="footer-menu-link" href="#">Inicio</a>
+                        <a class="footer-menu-link" href="#">Nosotros</a>
+                        <a class="footer-menu-link" href="#">Servicios</a>
+                        <a class="footer-menu-link" href="#">Proyectos</a>
+                        <a class="footer-menu-link" href="#">Contáctanos</a>
+                    </div>
+                </div>
+
+                <div class="footer-block">
+                    <div class="footer-social-media display-grid grid-row-5 grid-r-gap-2 text-left fade-in-up">
+                        <p>
+                            Encuéntranos en:
+                        </p>
+                        <a class="footer-social-link" href="#"><i class="fa-brands fa-instagram"></i>
+                            <text>Atelier_3Arq</text></a>
+                        <a class="footer-social-link" href="#"><i class="fa-brands fa-whatsapp"></i> <text>+56 9 3073
+                                3600</text></a>
+                        <a class="footer-social-link" href="#"><i class="fa-solid fa-location-dot"></i> <text>18 N, n°
+                                1624,
+                                ViÑA DEL MAR</text></a>
+                        <a class="footer-social-link" href="#"><i class="fa-regular fa-envelope"></i>
+                            <text>contacto@atelier3arq.cl</text></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-copyright">
+                <h4 class="section-subtitle text-white text-left fade-in-up">
+                    Copyright © 2026 Atelier3arq. Todos los derechos reservados.
+                </h4>
+            </div>
+
+        </footer>
+    </div>
+
+    <!-- JQUERY CORE 4.1.0 -->
+    <script src="assets/plugins/jquery/js/jquery-4.1.0.js"></script>
+
+    <!-- TINY SLIDER -->
+    <script src="assets/plugins/tiny-slider/js/tiny-slider.js"></script>
+
+    <!-- VARIABLES GLOBALES JS -->
+    <script src="assets/js/global/global-variables.js"></script>
+
+    <!-- FUNCIONES JS GLOBALES -->
+    <script src="assets/js/global/global-functions.js"></script>
+
+    <!-- EVENTOS DOM GLOBALES JS -->
+    <script src="assets/js/global/global-dom-events.js"></script>
+
+    <!-- FUNCIONES OBSERVADOR DE ANIMACIONES JS -->
+    <script src="assets/js/observers-cores/animation-observer-core.js"></script>
+
+    <!-- FUNCIONES OBSERVADOR DE HEADER JS -->
+    <script src="assets/js/observers-cores/header-observer-core.js"></script>
+
+    <!-- FUNCIONES CARRUSEL DE ELEMENTOS - HOME-PAGE JS -->
+    <script src="assets/js/carousels/home-page/home-page-carousels.js"></script>
+
+</body>
+
+</html>
