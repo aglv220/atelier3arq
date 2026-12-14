@@ -5,6 +5,18 @@ EVENTOS DE ELEMENTOS DOM HTML GLOBALES - VERSIÓN 1.0
 ****************************************************/
 
 $(document).ready(function () {
+  /**** EJECUTAR LLAMADO DE FUNCIONES REQUERIDAS DURANTE LA CARGA DE LA WEB ****/
+
+  load_startup_functions();
+
+  /**** FUNCIÓN QUE LLAMA TODAS LAS FUNCIONES REQUERIDAS DURANTE LA CARGA DE LA WEB ****/
+
+  function load_startup_functions() {
+
+    // INICIAR PRELOAD [SPINNER DE CARGA] DE LA WEB
+    init_preload_spinner(preload_spinner_container_element, false);
+  }
+
   // EVENTO: CUANDO SALE EL MOUSE - TOP NAVIGATION SUBMENU
 
   $(CLASS_topnav_submenu).mouseleave(function () {

@@ -1,0 +1,103 @@
+.company-logo-spinner {
+  width: 120%;
+  filter: brightness(0) invert(1);
+  margin-bottom: 2rem;
+  margin-left: -1rem;
+}
+
+.spinner-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    0deg,
+    rgb(38 19 0) 0%,
+    rgb(101 51 0) 20%,
+    rgb(163 83 1) 40%,
+    rgb(169, 87, 0) 50%,
+    rgb(163 83 1) 60%,
+    rgb(101 51 0) 80%,
+    rgb(38 19 0) 101%
+  );
+  z-index: 50000;
+  opacity: 1;
+  -webkit-transition: all 1s;
+  -moz-transition: all 1s;
+  -o-transition: all 1s;
+  transition: all 1s;
+}
+
+.spinner-container.show-spinner {
+  animation: gradual-opacity-to-1-animation 0.5s;
+}
+
+.spinner-container.hide-spinner {  
+  animation: gradual-opacity-to-0-animation 0.5s ease forwards;
+}
+
+.spinner {
+  position: absolute;
+  top: 40%;
+  margin-top: -12px;
+  left: 50%;
+  margin-left: -80px;
+  height: 24px;
+  width: 160px;
+  text-align: center;
+  display: block;
+}
+
+.spinner > div {
+  width: 25px;
+  height: 25px;
+  background: rgb(0, 0, 0);
+  background: linear-gradient(
+    310deg,
+    rgb(255, 255, 255) 0%,
+    rgb(255, 255, 255) 50%,
+    rgb(255, 255, 255) 100%
+  );
+  border-radius: 100%;
+  display: inline-block;
+  -webkit-animation: bouncedelay 1s infinite ease-in-out;
+  transform-origin: 50% 50%;
+  animation: bouncedelay 0.5s linear alternate infinite;
+  -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
+}
+
+.spinner .bounce1 {
+  -webkit-animation-delay: -0.32s;
+  animation-delay: -0.32s;
+  margin-right: 0.25rem;
+}
+
+.spinner .bounce2 {
+  -webkit-animation-delay: -0.16s;
+  animation-delay: -0.16s;
+  margin-right: 0.25rem;
+}
+
+@keyframes bouncedelay {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    -webkit-transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  40% {
+    transform: translate3d(0, 30%, 0) scale(1.2);
+    -webkit-transform: translate3d(0, 30%, 0) scale(1.2);
+  }
+
+  80% {
+    transform: translate3d(0, 100%, 0) scale(1);
+    -webkit-transform: translate3d(0, 100%, 0) scale(1);
+  }
+
+  100% {
+    transform: translate3d(0, 100%, 0) scale(1);
+    -webkit-transform: translate3d(0, 100%, 0) scale(1);
+  }
+}

@@ -68,6 +68,10 @@
 
     <link rel="stylesheet" href="assets/css/responsive/phone-screens-style.css">
 
+    <!--########### HOJA DE ESTILOS - PRELOAD SPINNER CARGA DE PÁGINA ###########-->
+
+    <link rel="stylesheet" href="assets/css/global/preload.min.css">
+
     <!-- SCRIPT JS - VALIDACIÓN DE CARACTERES -->
     <script src="assets/js/validation/characters-validation.js"></script>
 
@@ -79,9 +83,9 @@
 
         <div class="header-top-bar bg-gray-transparent-06">
 
-            <div class="header-info animation-move-to-right">
+            <div class="header-info">
 
-                <ul class="header-info-list">
+                <ul class="header-info-list fade-in-up">
                     <li>Arquitectura</li>
                     <li>Construcción</li>
                     <li>Aislación</li>
@@ -92,9 +96,9 @@
 
             <div class="header-navigation">
 
-                <div class="navigation-logo">
+                <div class="navigation-logo fade-in-right">
                     <a href="#">
-                        <img alt="Logotipo principal de la empresa" class="animation-move-to-down">
+                        <img alt="Logotipo principal de la empresa">
                     </a>
                 </div>
 
@@ -109,7 +113,7 @@
 
                 </nav>
 
-                <div class="navigation-top-menu animation-move-to-left">
+                <div class="navigation-top-menu fade-in-left">
 
                     <a href="#" class="top-menu-link">Inicio</a>
 
@@ -501,9 +505,9 @@
                             Trabajos recientes
                         </h2>
 
-                        <div class="proyects-images row-type-1">
+                        <div class="proyects-images row-type-1 fade-in-up">
 
-                            <div class="container-proyect-image fade-in-up">
+                            <div class="container-proyect-image">
                                 <a href="#" class="link-proyect">
                                     <img alt=""
                                         src="media/images/home-page/proyects-section/07-proyecto-casa-lliu-lliu.jpg">
@@ -518,7 +522,7 @@
 
                             <div class="proyects-images column-type-1">
 
-                                <div class="container-proyect-image-column fade-in-up">
+                                <div class="container-proyect-image-column">
                                     <a href="#" class="link-proyect">
                                         <img alt=""
                                             src="media/images/home-page/proyects-section/08-proyecto-casa-vargas.jpg">
@@ -531,7 +535,7 @@
 
                                 </div>
 
-                                <div class="container-proyect-image-column fade-in-up">
+                                <div class="container-proyect-image-column">
                                     <a href="#" class="link-proyect">
                                         <img alt=""
                                             src="media/images/home-page/proyects-section/09-proyecto-cafeteria-johnson.jpg">
@@ -546,7 +550,7 @@
 
                             </div>
 
-                            <div class="container-proyect-image fade-in-up">
+                            <div class="container-proyect-image">
                                 <a href="#" class="link-proyect">
                                     <img alt="" src="media/images/home-page/proyects-section/10-proyecto-casa-cubo.jpg">
                                     <div class="proyect-image-description">
@@ -865,6 +869,15 @@
 
             </section>
 
+        </div>
+
+        <div class="spinner-container display-none">
+            <div class="spinner">
+                <img class="company-logo-spinner" src="media/logos/logo-atelier-color-alt.svg">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+            </div>
         </div>
 
         <footer class="bg-secondary-solid" obs-id="s-solid">

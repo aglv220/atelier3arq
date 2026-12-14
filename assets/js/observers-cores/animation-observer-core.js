@@ -27,10 +27,29 @@ const observer_animations = new IntersectionObserver(
   animations_observer_options,
 );
 
-// Marcar el elemento o clase que desencadenará el observador "fade-in-up"
-const animated_elements = document.querySelectorAll(".fade-in-up");
+// Marcar el elemento o clase que desencadenará el observador
+const fadeinup_elements = document.querySelectorAll(".fade-in-up");
 
-// Ejecutar la funcionalidad del observador "fade-in-up"
-animated_elements.forEach((elem) => {
+const fadeindown_elements = document.querySelectorAll(".fade-in-down");
+
+const fadeinright_elements = document.querySelectorAll(".fade-in-right");
+
+const fadeinleft_elements = document.querySelectorAll(".fade-in-left");
+
+// Ejecutar la funcionalidad del observador
+
+fadeinup_elements.forEach((elem) => {
+  observer_animations.observe(elem);
+});
+
+fadeindown_elements.forEach((elem) => {
+  observer_animations.observe(elem);
+});
+
+fadeinright_elements.forEach((elem) => {
+  observer_animations.observe(elem);
+});
+
+fadeinleft_elements.forEach((elem) => {
   observer_animations.observe(elem);
 });

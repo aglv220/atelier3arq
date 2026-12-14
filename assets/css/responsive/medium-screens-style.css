@@ -165,11 +165,6 @@
     padding-right: 0.65rem;
   }
 
-  .services-images.row-type-1 div:last-child .service-image-description,
-  .services-images.row-type-2 div:first-child .service-image-description {
-    max-width: 85.5%;
-  }
-
   /**************************************************
           SECCION # 5 - PROYECTOS REALIZADOS - ESTILOS
   ***************************************************/

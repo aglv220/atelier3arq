@@ -4,6 +4,29 @@ FUNCIONES GLOBALES DE LA WEB - VERSIÓN 1.0
 ##########################################
 *****************************************/
 
+/**** FUNCIÓN PARA INICIAR SPINNER DE CARGA DE LA WEB ****/
+
+function init_preload_spinner(
+  preload_spinner_container_element,
+  load_spinner = true,
+) {
+  if (load_spinner) {
+    preload_spinner_container_element.removeClass("display-none");
+
+    setTimeout(() => {
+      preload_spinner_container_element.addClass("hide-spinner");
+
+      preload_spinner_container_element.removeClass("show-spinner");
+
+      setTimeout(() => {
+        BOOL_web_loaded = true;
+
+        preload_spinner_container_element.addClass("display-none");
+      }, 300);
+    }, 300);
+  }
+}
+
 /**** FUNCION PARA ABRIR / CERRAR SUBMENU TOPBAR ****/
 
 function toggle_submenu_topbar(submenu_list_element) {
@@ -135,7 +158,7 @@ function toggle_responsive_submenu(submenu_list_element) {
 
     submenu_list_element.addClass("display-none");
 
-    setTimeout(() => {      
+    setTimeout(() => {
       submenu_list_element.removeClass("display-grid");
       submenu_list_element.removeClass("grid-row-1");
     }, 250);
