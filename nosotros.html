@@ -8,7 +8,7 @@
     <title>Atelier3Arq</title>
 
     <!-- FAVICON DE LA WEB -->
-     
+
     <link rel="shortcut icon" href="media/favicon/favicon.svg" type="image/x-icon">
 
     <!-- FONT FAMILY MONTSERRAT - GOOGLE APIS -->
@@ -30,7 +30,11 @@
 
     <link rel="stylesheet" href="assets/css/icons/custom-icons.min.css">
 
-    <!-- HOJA DE ESTILOS - ANIMACIONES DE LA WEB -->
+    <!-- HOJA DE ESTILOS - KEYFRAMES DE ANIMACIONES -->
+
+    <link rel="stylesheet" href="assets/css/global/web-keyframes.css">
+
+    <!-- HOJA DE ESTILOS - ANIMACIONES Y TRANSICIONES DE LA WEB -->
 
     <link rel="stylesheet" href="assets/css/global/web-animations.css">
 
@@ -45,6 +49,10 @@
     <!-- HOJA DE ESTILOS - CSS GLOBAL PARA TODAS LAS PAGINAS -->
 
     <link rel="stylesheet" href="assets/css/global/global-style.css">
+
+    <!-- HOJA DE ESTILOS - COMPONENTES HTML GLOBALES -->
+
+    <link rel="stylesheet" href="assets/css/global/components.css">
 
     <!-- COMPLEMENTO CSS - TINY SLIDER -->
 
@@ -105,7 +113,7 @@
             <div class="header-navigation">
 
                 <div class="navigation-logo fade-in-right">
-                    <a href="#">
+                    <a href="index.html">
                         <img alt="Logotipo principal de la empresa">
                     </a>
                 </div>
@@ -123,7 +131,7 @@
 
                 <div class="navigation-top-menu fade-in-left">
 
-                    <a href="#" class="top-menu-link">Inicio</a>
+                    <a href="index.html" class="top-menu-link">Inicio</a>
 
                     <a href="#" class="top-menu-link">Nosotros</a>
 
@@ -170,17 +178,17 @@
             </div>
 
             <div class="responsive-menu-image">
-                <a href="#">
+                <a href="index.html">
                     <img alt="Logo de menú responsivo">
                 </a>
             </div>
 
             <ul>
                 <li>
-                    <a class="responsive-menu-link" href="#">Inicio</a>
+                    <a class="responsive-menu-link" href="index.html">Inicio</a>
                 </li>
                 <li>
-                    <a class="responsive-menu-link" href="#">Nosotros</a>
+                    <a class="responsive-menu-link" href="nosotros.html">Nosotros</a>
                 </li>
                 <li>
                     <div class="responsive-navigation-submenu">
@@ -221,7 +229,339 @@
 
         <div class="body-container">
 
+            <!-- SECCION # 1 - BIENVENIDA -->
 
+            <section class="custom-section section-background-image height-700 observer-section" obs-id="s-transparent">
+
+                <div class="section-background-photo">
+                    <img src="media/wallpapers/about-us/00-hero-nosotros-cabana-nocturna.jpg" alt="">
+                </div>
+
+                <div class="section-background-content align-content-end">
+
+                    <div class="section-background-text fade-in-down">
+                        <h5 class="section-subtitle">
+                            Tu idea en buenas manos
+                        </h5>
+                        <h2 class="section-main-title">
+                            Nuestro equipo
+                        </h2>
+                        <p class="section-description">
+                            Estudio de arquitectura y construcción en Viña del Mar.
+                        </p>
+                        <p class="section-main-message">
+                            En ATELIER 3ARQ diseñamos y construimos espacios pensando
+                            en tu bienestar, conjugando estética, funcionalidad y confort térmico.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SECCION # 2 - VALORES -->
+
+            <section class="custom-section grid-pattern-background observer-section" obs-id="s-solid">
+
+                <div class="container-flex-row align-items-center">
+
+                    <div class="flex-1-1-0 text-left">
+
+                        <h5 class="section-subtitle text-primary fade-in-up">
+                            Nuestra esencia
+                        </h5>
+
+                        <h2 class="section-title text-white fade-in-up">
+                            Que nos guía en cada proyecto
+                        </h2>
+
+                        <div class="cards-container gap-0-2 cards-columns-2 padding-sides-10 
+                        align-items-end pb-2 fade-in-up mobile-hidden">
+
+                            <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                                <div class="align-content-start">
+                                    <i class="fa-solid fa-2x fa-flag text-primary"></i>
+
+                                    <h4 class="card-title">
+                                        Visión
+                                    </h4>
+
+                                    <p class="card-paragraph">
+                                        Transformamos tus ideas en espacios placenteros de habitar. Queremos elevar el
+                                        estándar de la construcción, cumpliendo con excelencia espacial, eficiencia y
+                                        rigor regulatorio.
+                                    </p>
+                                </div>
+
+                            </div>
+
+                            <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                                <div class="align-content-start">
+                                    <i class="fa-solid fa-2x fa-eye text-primary"></i>
+
+                                    <h4 class="card-title">
+                                        Misión
+                                    </h4>
+
+                                    <p class="card-paragraph">
+                                        Queremos ser la empresa referente en arquitectura de proyectos a nivel regional
+                                        y nacional, reconocida por transformar la complejidad en certeza para nuestros
+                                        clientes.
+                                    </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div
+                            class="cards-container gap-0-2 cards-columns-3 align-items-start pb-1 fade-in-up mobile-hidden">
+
+                            <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                                <div class="align-content-start">
+                                    <i class="fa-solid fa-2x fa-hand-back-fist text-primary"></i>
+
+                                    <h4 class="card-title">
+                                        Rigurosos
+                                    </h4>
+
+                                    <p class="card-paragraph">
+                                        Cada encargo se aborda desde la normativa, la física de la construcción y la
+                                        supervisión en terreno, erradicando improvisaciones y gastos innecesarios.
+                                    </p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                                <div class="align-content-start">
+                                    <i class="fa-solid fa-2x fa-lightbulb text-primary"></i>
+
+                                    <h4 class="card-title">
+                                        Innovadores
+                                    </h4>
+
+                                    <p class="card-paragraph">
+                                        Desarrollamos nuevas ideas y buscamos la excelencia en cada uno de nuestros
+                                        proyectos. Estamos a la vanguardia con nuestro software y nuestras técnicas de
+                                        construcción.
+                                    </p>
+                                </div>
+
+                            </div>
+
+                            <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                                <div class="align-content-start">
+                                    <i class="fa-solid fa-2x fa-check-to-slot text-primary"></i>
+
+                                    <h4 class="card-title">
+                                        Eficientes
+                                    </h4>
+
+                                    <p class="card-paragraph">
+                                        Proyectamos nuestras construcciones para que destaquen por su durabilidad. No
+                                        solo entregamos espacios lindos, sino también útiles y acogedores.
+                                    </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="cards-items-mobile grid-r-gap-2 cards-columns-1 pb-1 fade-in-up">
+
+                    <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                        <div class="align-content-start">
+                            <i class="fa-solid fa-2x fa-flag text-primary"></i>
+
+                            <h4 class="card-title">
+                                Visión
+                            </h4>
+
+                            <p class="card-paragraph">
+                                Transformamos tus ideas en espacios placenteros de habitar. Queremos elevar el
+                                estándar de la construcción, cumpliendo con excelencia espacial, eficiencia y
+                                rigor regulatorio.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                        <div class="align-content-start">
+                            <i class="fa-solid fa-2x fa-eye text-primary"></i>
+
+                            <h4 class="card-title">
+                                Misión
+                            </h4>
+
+                            <p class="card-paragraph">
+                                Queremos ser la empresa referente en arquitectura de proyectos a nivel regional
+                                y nacional, reconocida por transformar la complejidad en certeza para nuestros
+                                clientes.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                        <div class="align-content-start">
+                            <i class="fa-solid fa-2x fa-hand-back-fist text-primary"></i>
+
+                            <h4 class="card-title">
+                                Rigurosos
+                            </h4>
+
+                            <p class="card-paragraph">
+                                Cada encargo se aborda desde la normativa, la física de la construcción y la
+                                supervisión en terreno, erradicando improvisaciones y gastos innecesarios.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                        <div class="align-content-start">
+                            <i class="fa-solid fa-2x fa-lightbulb text-primary"></i>
+
+                            <h4 class="card-title">
+                                Innovadores
+                            </h4>
+
+                            <p class="card-paragraph">
+                                Desarrollamos nuevas ideas y buscamos la excelencia en cada uno de nuestros
+                                proyectos. Estamos a la vanguardia con nuestro software y nuestras técnicas de
+                                construcción.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="card-item height-180 text-center text-secondary bg-white-solid">
+
+                        <div class="align-content-start">
+                            <i class="fa-solid fa-2x fa-check-to-slot text-primary"></i>
+
+                            <h4 class="card-title">
+                                Eficientes
+                            </h4>
+
+                            <p class="card-paragraph">
+                                Proyectamos nuestras construcciones para que destaquen por su durabilidad. No
+                                solo entregamos espacios lindos, sino también útiles y acogedores.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SECCION # 3 - EQUIPO -->
+
+            <section class="custom-section observer-section" obs-id="s-solid">
+
+                <div class="container-flex-row align-items-center">
+
+                    <div class="flex-1-1-0 text-left">
+
+                        <h5 class="section-subtitle text-primary fade-in-up">
+                            Nuestra esencia
+                        </h5>
+
+                        <h2 class="section-title text-secondary fade-in-up">
+                            Quienes conforman Atelier 3ARQ
+                        </h2>
+
+                        <div class="cards-container gap-0-2 cards-columns-3 align-items-end pb-2 fade-in-up">
+
+                            <div class="card-member">
+                                <div class="card-member-photo height-300">
+                                    <img src="media/images/about-us/01-equipo-jose-rivera.jpg"
+                                        alt="Foto de miembro del equipo">
+                                </div>
+                                <div class="card-member-name">
+                                    <h4>José Rivera</h4>
+                                    <h5>Gerencia</h5>
+                                </div>
+                            </div>
+
+                            <div class="card-member">
+                                <div class="card-member-photo height-300">
+                                    <img src="media/images/about-us/02-equipo-lorena-gallardo.jpg"
+                                        alt="Foto de miembro del equipo">
+                                </div>
+                                <div class="card-member-name">
+                                    <h4>Lorena Gallardo</h4>
+                                    <h5>Gestión Administrativa</h5>
+                                </div>
+                            </div>
+
+                            <div class="card-member">
+                                <div class="card-member-photo height-300">
+                                    <img src="media/images/about-us/03-equipo-fernando-llanos.jpg"
+                                        alt="Foto de miembro del equipo">
+                                </div>
+                                <div class="card-member-name">
+                                    <h4>Fernando llanos</h4>
+                                    <h5>Dibujante Arquitectura</h5>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+
+            </section>
+
+            <!-- SECCION # 4 - CONTACTO -->
+
+            <section class="custom-section contact-block grid-pattern-background observer-section" obs-id="s-solid">
+
+                <div class="contact-container container-flex-row align-items-center text-white">
+
+                    <div class="contact-details flex-1-1-0">
+
+                        <h2 class="section-title fade-in-up">
+                            ¿Tienes un proyecto en mente?
+                        </h2>
+
+                        <p class="section-main-message fade-in-up">
+                            Conversemos sobre cómo hacer realidad tu próximo espacio.
+                        </p>
+
+                    </div>
+
+                    <div class="contact-button flex-1-1-0 text-right">
+
+                        <a href="#" class="atelier-button primary-button fade-in-up">Hablemos de tu proyecto <i
+                                class="fa-solid fa-chevron-right"></i></a>
+
+                    </div>
+
+                </div>
+
+            </section>
 
         </div>
 

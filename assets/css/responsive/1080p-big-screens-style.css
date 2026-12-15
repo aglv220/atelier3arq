@@ -5,6 +5,70 @@
 /*===================================================================================*/
 
 @media (min-width: 1800px) and (max-width: 2399px) and (min-height: 900px) {
+  /****************************************
+  =====COMPONENTES GLOBALES - ESTILOS=====
+  ****************************************/
+
+  /* SECCION PRINCIPAL */
+
+  .custom-section .section-main-title {
+    font-size: 3.5rem;
+  }
+
+  /* SECTION BACKGROUND */
+
+  .section-background-image {
+    margin-top: -15.7rem;
+    min-height: 1083px !important;
+  }
+
+  .section-background-text {
+    padding-top: 2rem;
+    padding-left: 20rem;
+    padding-right: 20rem;
+    padding-bottom: 4rem;
+  }
+
+  /* CARDS ITEMS */
+
+  .cards-container {
+    gap: 0px 1rem !important;
+  }
+
+  .cards-container.padding-sides-10 {
+    padding-left: 7rem;
+    padding-right: 7rem;
+  }
+
+  .cards-container .card-item {
+    height: 250px !important;
+  }
+
+  .cards-container .card-title {
+    font-size: 1.4rem;
+  }
+
+  .cards-container .card-paragraph {
+    font-size: 1.2rem;
+  }
+
+  /* SECCION DE CONTACTO */
+
+  .custom-section.contact-block {
+    padding-top: 2rem;
+    padding-left: 20rem;
+    padding-right: 20rem;
+    padding-bottom: 2rem;
+  }
+
+  .custom-section.contact-block .section-title {
+    font-size: 1.7rem;
+  }
+
+  .custom-section.contact-block .section-main-message {
+    font-size: 1.3rem;
+  }
+
   /********** ESTILOS GLOBALES **********/
 
   /********************************************
@@ -90,7 +154,7 @@
     padding-bottom: 5rem;
   }
 
-  .welcome-section .container-flex-row.align-center {
+  .welcome-section .container-flex-row.align-items-center {
     align-items: end;
   }
 

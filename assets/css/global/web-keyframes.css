@@ -1,0 +1,192 @@
+/****************************************
+#########################################
+KEYFRAMES ANIMACIONES WEB - VERSIÓN 1.0
+#########################################
+****************************************/
+
+/* ANIMACION DE SALIDA */
+
+@keyframes exit-scale-animation {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+
+/* SUBRAYADO */
+
+@keyframes underline-animation {
+  0% {
+    text-decoration: none;
+  }
+
+  100% {
+    text-decoration: underline;
+  }
+}
+
+/* ROTACION */
+
+@keyframes  rotation-360-animation {
+  0% {
+    transform: rotateZ(0deg);
+  }
+
+  100% {
+    transform: rotateZ(360deg);
+  }
+}
+
+/* BOUNCE */
+
+@keyframes scale-rotation-animation {
+  0% {
+    transform: rotateZ(25deg);
+  }
+
+  25% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.25);
+  }
+
+  75% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: rotateZ(25deg);
+  }
+}
+
+/* OPACIDAD GRADUAL */
+
+@keyframes gradual-opacity-to-1-animation {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* OPACIDAD INVERTIDA */
+
+@keyframes gradual-opacity-to-0-animation {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+/* MOVER HACIA ARRIBA*/
+
+@keyframes move-to-up-animation {
+  0% {
+    opacity: 0;
+    transform: translateY(10vh);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOVER HACIA ABAJO*/
+
+@keyframes move-to-down-animation {
+  0% {
+    opacity: 0;
+    transform: translateY(-10vh);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOVER HACIA LA DERECHA*/
+
+@keyframes move-to-right-animation {
+  0% {
+    opacity: 0;
+    transform: translateX(-10vh);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* MOVER HACIA LA IZQUIERDA*/
+
+@keyframes move-to-left-animation {
+  0% {
+    opacity: 0;
+    transform: translateX(10vh);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ANIMACION DE CARGA */
+
+@keyframes loading-animation-2 {
+  0% {
+    opacity: 0;
+    transform: translateX(-10vh);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateX(10);
+  }
+}
+
+@keyframes loading-animation-1 {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(5deg);
+  }
+
+  50% {
+    transform: rotate(0deg);
+  }
+
+  55% {
+    transform: rotate(0deg);
+  }
+
+  70% {
+    transform: rotate(-5deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}

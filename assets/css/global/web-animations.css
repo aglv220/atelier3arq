@@ -1,188 +1,87 @@
-/****** ANIMACIONES PÁGINA WEB ******/
+/****************************************
+#########################################
+ANIMACIONES Y TRANSICIONES - VERSIÓN 1.0
+#########################################
+****************************************/
 
-/* ANIMACION DE SALIDA */
+/**##### CLASES - ANIMACIONES #####**/
 
-@keyframes exit-scale-animation {
-  0% {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  100% {
-    opacity: 0;
-    transform: scale(0.8);
-  }
+.animation-rotation {
+  animation: rotation-360-animation 0.5s;
 }
 
-/* SUBRAYADO */
-
-@keyframes underline-animation {
-  0% {
-    text-decoration: none;
-  }
-
-  100% {
-    text-decoration: underline;
-  }
+.animation-move-to-up {
+  animation: move-to-up-animation 0.5s;
 }
 
-/* ROTACION */
-
-@keyframes  rotation-360-animation {
-  0% {
-    transform: rotateZ(0deg);
-  }
-
-  100% {
-    transform: rotateZ(360deg);
-  }
+.animation-move-to-down {
+  animation: move-to-down-animation 0.5s;
 }
 
-/* BOUNCE */
-
-@keyframes scale-rotation-animation {
-  0% {
-    transform: rotateZ(25deg);
-  }
-
-  25% {
-    transform: scale(1);
-  }
-
-  50% {
-    transform: scale(1.25);
-  }
-
-  75% {
-    transform: scale(1);
-  }
-
-  100% {
-    transform: rotateZ(25deg);
-  }
+.animation-move-to-left {
+  animation: move-to-left-animation 0.5s;
 }
 
-/* OPACIDAD GRADUAL */
-
-@keyframes gradual-opacity-to-1-animation {
-  0% {
-    opacity: 0;
-  }
-
-  100% {
-    opacity: 1;
-  }
+.animation-move-to-right {
+  animation: move-to-right-animation 0.5s;
 }
 
-/* OPACIDAD INVERTIDA */
+/* ANIMACION DE ROTACION DE ICONO DE MENU */
 
-@keyframes gradual-opacity-to-0-animation {
-  0% {
-    opacity: 1;
-  }
-
-  100% {
-    opacity: 0;
-  }
+.menu-anim-rotation {
+  animation: rotation-360-animation 0.5s;
 }
 
-/* MOVER HACIA ARRIBA*/
+/**##### TRANSICIONES DE CARGA DE ELEMENTOS #####*/
 
-@keyframes move-to-up-animation {
-  0% {
-    opacity: 0;
-    transform: translateY(10vh);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.fade-in-down {
+  opacity: 0;
+  transform: translateY(-10vh);
+  transition:
+    opacity 0.8s ease-out,
+    transform 0.8s ease-out;
 }
 
-/* MOVER HACIA ABAJO*/
-
-@keyframes move-to-down-animation {
-  0% {
-    opacity: 0;
-    transform: translateY(-10vh);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.fade-in-down.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-/* MOVER HACIA LA DERECHA*/
-
-@keyframes move-to-right-animation {
-  0% {
-    opacity: 0;
-    transform: translateX(-10vh);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateX(0);
-  }
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.8s ease-out,
+    transform 0.8s ease-out;
 }
 
-/* MOVER HACIA LA IZQUIERDA*/
-
-@keyframes move-to-left-animation {
-  0% {
-    opacity: 0;
-    transform: translateX(10vh);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateX(0);
-  }
+.fade-in-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-/* ANIMACION DE CARGA */
-
-@keyframes loading-animation-2 {
-  0% {
-    opacity: 0;
-    transform: translateX(-10vh);
-  }
-
-  50% {
-    opacity: 1;
-    transform: translateX(0);
-  }
-
-  100% {
-    opacity: 0;
-    transform: translateX(10);
-  }
+.fade-in-right {
+  opacity: 0;
+  transform: translateX(-10vh);
+  transition:
+    opacity 0.8s ease-out,
+    transform 0.8s ease-out;
 }
 
-@keyframes loading-animation-1 {
-  0% {
-    transform: rotate(0deg);
-  }
+.fade-in-right.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
 
-  25% {
-    transform: rotate(5deg);
-  }
+.fade-in-left {
+  opacity: 0;
+  transform: translateX(10vh);
+  transition:
+    opacity 0.8s ease-out,
+    transform 0.8s ease-out;
+}
 
-  50% {
-    transform: rotate(0deg);
-  }
-
-  55% {
-    transform: rotate(0deg);
-  }
-
-  70% {
-    transform: rotate(-5deg);
-  }
-
-  100% {
-    transform: rotate(0deg);
-  }
+.fade-in-left.is-visible {
+  opacity: 1;
+  transform: translateX(0);
 }

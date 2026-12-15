@@ -30,9 +30,18 @@ var CLASS_responsive_togicn_submenu = ".toggle-responsive-submenu";
 var CLASS_preload_spinner_container = ".spinner-container";
 var CLASS_preload_spinner = ".spinner";
 
+var CLASS_testimonials_carousel = ".testimonials-slider";
+var CLASS_proyects_carousel = ".proyects-slider";
+var CLASS_clients_carousel = ".clients-slider";
+var CLASS_custom_carousel = ".custom-slider";
+
 /*****************************************
     ELEMENTOS DOM CREADOS
 *****************************************/
 
 // PRELOAD CONTAINER ELEMENT
-preload_spinner_container_element = $(CLASS_preload_spinner_container);
+var preload_spinner_container_element = $(CLASS_preload_spinner_container);
+
+var testimonials_carousel = $(CLASS_testimonials_carousel);
+var proyects_carousel = $(CLASS_proyects_carousel);
+var clients_carousel = $(CLASS_clients_carousel);

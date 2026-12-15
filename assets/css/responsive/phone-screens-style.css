@@ -140,6 +140,81 @@
     background: #ff8200;
   }
 
+  /****************************************
+  =====COMPONENTES GLOBALES - ESTILOS=====
+  ****************************************/
+
+  /* SECCION PRINCIPAL*/
+
+  .custom-section .section-description {
+    display: none;
+  }
+
+  .custom-section.contact-block .section-title {
+    font-size: 1.2rem;
+  }
+
+  .custom-section.contact-block .section-main-message {
+    font-size: 0.9rem;
+  }
+
+  /* CARDS ITEMS */
+
+  .cards-container.mobile-hidden {
+    display: none;
+  }
+
+  .cards-items-mobile {
+    display: grid;
+  }
+
+  .card-item {
+    height: 150px !important;
+    padding: 2rem 2rem 2.5rem 2rem;
+  }
+
+  .cards-container.cards-columns-3 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .cards-container.cards-columns-3.gap-0-2 {
+    row-gap: 2rem;
+  }
+
+  .cards-container .card-member .card-member-name {
+    bottom: auto;
+    margin-top: -3.8rem;
+  }
+
+  .cards-container .card-member .card-member-name h4 {
+    text-transform: uppercase;
+  }
+
+  /* SECTION BACKGROUND */
+
+  .section-background-image {
+    margin-top: 0rem;
+    min-height: 700px !important;
+  }
+
+  .section-background-text {
+    padding-top: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 2rem;
+  }
+
+  /* CONTACT SECTION */
+
+  .contact-container.container-flex-row {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .contact-container.container-flex-row.align-items-center {
+    align-items: flex-start;
+  }
+
   /***********************************************
   ==========HOME-PAGE SECCIONES - ESTILOS=========
   ***********************************************/
@@ -476,7 +551,7 @@
     font-size: 1.25rem;
   }
 
-  .contact-section .container-flex-row.align-center {
+  .contact-section .container-flex-row.align-items-center {
     align-items: flex-start;
   }
 

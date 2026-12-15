@@ -5,6 +5,56 @@
 /*===========================================================================*/
 
 @media (min-width: 1024px) and (max-height: 650px) {
+  /****************************************
+  =====COMPONENTES GLOBALES - ESTILOS=====
+  ****************************************/
+
+  /* SECCIONES CUSTOMIZADAS */
+
+  .custom-section.contact-block {
+    padding-top: 2rem;
+    padding-left: 12rem;
+    padding-right: 12rem;
+    padding-bottom: 2rem;
+  }
+
+  .custom-section.contact-block .section-title {
+    font-size: 1.3rem;
+  }
+
+  .custom-section.contact-block .section-main-message {
+    font-size: 0.9rem;
+  }
+
+  /* SECTION BACKGROUND */
+
+  .section-background-image {
+    margin-top: -12.1rem;
+    min-height: 555px !important;
+  }
+
+  .section-background-text {
+    padding-top: 2rem;
+    padding-left: 12rem;
+    padding-right: 12rem;
+    padding-bottom: 4rem;
+  }
+
+  /* CARDS ITEMS */
+
+  .cards-container {
+    gap: 0px 1rem !important;
+  }
+
+  .cards-container.padding-sides-10 {
+    padding-left: 7rem;
+    padding-right: 7rem;
+  }
+
+  .card-item {
+    height: 220px !important;
+  }
+
   /***********************************************
   ==========HOME-PAGE SECCIONES - ESTILOS=========
   ***********************************************/

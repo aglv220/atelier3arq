@@ -300,10 +300,6 @@ a.toggle-submenu-parent:focus {
   cursor: pointer;
 }
 
-.menu-anim-rotation {
-  animation: rotation-360-animation 0.5s;
-}
-
 .top-menu-responsive {
   background: #000000;
   position: absolute;
@@ -408,6 +404,39 @@ a.toggle-submenu-parent:focus {
   color: #fff;
   cursor: pointer;
   margin-left: 1rem;
+}
+
+/****************************************
+=========SECTIONS PAGE - ESTILOS=========
+****************************************/
+
+.main-section {
+  background:
+    linear-gradient(rgba(45, 45, 45, 0.5)),
+    url("../../../media/wallpapers/home-page/00-hero-home-templo-principal-iump.jpg");
+  background-size: cover;
+  background-position: center;
+  margin-top: -13.7rem;
+}
+
+.main-section.height-600 {
+  min-height: 600px;
+}
+
+.main-section.height-700 {
+  min-height: 700px;
+}
+
+.main-section.height-800 {
+  min-height: 800px;
+}
+
+.main-section.height-900 {
+  min-height: 900px;
+}
+
+.main-text {
+  margin-top: 25rem;
 }
 
 /****************************************

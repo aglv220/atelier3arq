@@ -336,7 +336,7 @@
 .testimonials-section {
   background:
     linear-gradient(rgba(45, 45, 45, 0.97)),
-    url("../../../../media/wallpapers/patron-cuadricula-demo.jpg");
+    url("../../../../media/wallpapers/patterns/patron-cuadricula-demo.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -410,7 +410,7 @@
 .contact-section {
   background:
     linear-gradient(rgba(45, 45, 45, 0.97)),
-    url("../../../../media/wallpapers/patron-cuadricula-demo.jpg");
+    url("../../../../media/wallpapers/patterns/cuadricula-negra-50x50.jpg");
   background-size: cover;
   background-position: center;
 }

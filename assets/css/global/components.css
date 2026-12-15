@@ -1,0 +1,239 @@
+/****************************************
+#########################################
+COMPONENTES GLOBALES HTML - VERSIÓN 1.0
+#########################################
+****************************************/
+
+/****************************************
+            SECTION BACKGROUND
+****************************************/
+
+.section-background-image {
+  width: 100%;
+  height: 300px;
+  padding: 0rem !important;
+  position: relative;
+  margin-top: -13.2rem;
+}
+
+.section-background-image.height-300 {
+  min-height: 300px;
+}
+
+.section-background-image.height-400 {
+  min-height: 400px;
+}
+
+.section-background-image.height-500 {
+  min-height: 500px;
+}
+
+.section-background-image.height-600 {
+  min-height: 600px;
+}
+
+.section-background-image.height-700 {
+  min-height: 700px;
+}
+
+.section-background-image.height-800 {
+  min-height: 800px;
+}
+
+.section-background-image.height-900 {
+  min-height: 900px;
+}
+
+.section-background-photo img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  max-width: 100%;
+  transition: all 0.5s;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.section-background-content {
+  background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(255 255 255 / 10%) 100%);
+  color: #fff;
+  text-shadow: 1px 2px 0px #000000;
+  z-index: 100;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  flex: 1 1 0px;
+  transition: all 0.5s;
+}
+
+.section-background-text {
+  padding-top: 2rem;
+  padding-left: 12rem;
+  padding-right: 12rem;
+  padding-bottom: 4rem;
+}
+
+/****************************************
+    FONDO CON PATRÓN DE CUADRÍCULA
+****************************************/
+
+.grid-pattern-background {
+  background:
+    linear-gradient(rgba(45, 45, 45, 0.97)),
+    url("../../../media/wallpapers/patterns/cuadricula-negra-50x50.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/****************************************
+    CARDS CON CONTENIDO INFORMATIVO
+****************************************/
+
+.cards-container {
+  display: grid;
+}
+
+.cards-items-mobile {
+  display: none;
+}
+
+.cards-container,
+.cards-items-mobile {
+  justify-content: center;
+}
+
+.cards-container.gap-0-1,
+.cards-items-mobile.gap-0-1 {
+  gap: 0px 1rem;
+}
+
+.cards-container.gap-0-2,
+.cards-items-mobile.gap-0-2 {
+  gap: 0px 2rem;
+}
+
+.cards-container.cards-columns-1,
+.cards-items-mobile.cards-columns-1 {
+  grid-template-columns: 1fr;
+}
+
+.cards-container.cards-columns-2,
+.cards-items-mobile.cards-columns-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.cards-container.cards-columns-3,
+.cards-items-mobile.cards-columns-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.cards-container.padding-sides-10 {
+  padding-left: 10rem;
+  padding-right: 10rem;
+}
+
+.card-item {
+  padding: 2rem;
+  border-radius: 0.5rem;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.card-paragraph {
+  font-size: 0.8rem;
+}
+
+.card-item.height-180 {
+  height: 180px;
+}
+
+.card-item.height-200 {
+  height: 200px;
+}
+
+.card-item.height-250 {
+  height: 250px;
+}
+
+.card-item.height-300 {
+  height: 300px;
+}
+
+.card-item.height-400 {
+  height: 400px;
+}
+
+.card-item:hover {
+  cursor: pointer;
+  transform: scale(1.025);
+}
+
+/* CARDS PARA MIEMBROS DE EQUIPO DE LA EMPRESA */
+
+.card-member-photo {
+  width: 100%;
+}
+
+.card-member-photo.height-180 {
+  height: 180px;
+}
+
+.card-member-photo.height-200 {
+  height: 200px;
+}
+
+.card-member-photo.height-250 {
+  height: 250px;
+}
+
+.card-member-photo.height-300 {
+  height: 300px;
+}
+
+.card-member-photo.height-400 {
+  height: 400px;
+}
+
+.card-member-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 0.5rem;
+}
+
+.card-member-name {
+  position: absolute;
+  bottom: 1.95rem;
+  color: #000000;
+  background-color: #fff;
+  padding: 0.1rem 1.5rem 0.1rem 1rem;
+  border-top-right-radius: 0.8rem;
+  border-top: 0.01rem solid rgba(121, 121, 121, 0.2);
+  border-bottom: 0.01rem solid #fff;
+  border-right: 0.01rem solid rgba(121, 121, 121, 0.2);
+  margin-left: -0.1rem;
+}
+
+.card-member-name h4,
+.card-member-name h5 {
+  font-size: 0.8rem;
+  margin-block-start: 0.8em;
+  margin-block-end: 0.5em;
+}
+
+.card-member-name h5 {
+  font-weight: 400;
+}

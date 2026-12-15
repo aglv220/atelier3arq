@@ -85,6 +85,55 @@
     grid-template-columns: 0.5fr 1fr;
   }
 
+  /****************************************
+  =====COMPONENTES GLOBALES - ESTILOS=====
+  ****************************************/
+
+  /* SECCION PRINCIPAL */
+
+  .custom-section .section-title {
+    font-size: 1.4rem;
+  }  
+
+  /* SECTION BACKGROUND */
+
+  .section-background-image {
+    margin-top: -2rem;
+    min-height: 600px !important;
+  }
+
+  .section-background-text {
+    padding-top: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 2rem;
+  }
+
+  /* CARDS ITEMS */
+
+  .cards-container {
+    gap: 0px 1rem !important;
+  }
+
+  .cards-container.padding-sides-10 {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+
+  .card-item {
+    height: 220px !important;
+  }
+
+  /* SECCION DE CONTACTO */
+
+  .custom-section.contact-block .section-title {
+    font-size: 1rem;
+  }
+
+  .custom-section.contact-block .section-main-message {
+    font-size: 0.7rem;
+  }
+
   /***********************************************
   ==========HOME-PAGE SECCIONES - ESTILOS=========
   ***********************************************/
@@ -277,6 +326,7 @@
     padding-left: 2rem;
     padding-right: 1rem;
     padding-bottom: 1rem;
+    border-bottom: 0.4rem solid #2b2b2b;
   }
 
   .footer-copyright .section-subtitle {
