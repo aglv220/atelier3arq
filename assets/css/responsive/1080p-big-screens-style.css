@@ -71,6 +71,21 @@
     font-size: 1rem !important;
   }
 
+  /* CARDS PARA SKILLS O CARACTERISTICAS */
+
+  .card-skills-container .card-skills-row:nth-child(odd) {
+    padding-left: 15rem !important;
+    padding-right: 15rem !important;
+  }
+
+  .card-skills-container .card-title {
+    font-size: 1.25rem;
+  }
+
+  .card-skills-container .card-paragraph {
+    font-size: 1.05rem;
+  }
+
   /********** ESTILOS GLOBALES **********/
 
   /********************************************

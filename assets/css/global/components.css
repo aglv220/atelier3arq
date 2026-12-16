@@ -103,7 +103,38 @@ COMPONENTES GLOBALES HTML - VERSIÓN 1.0
 }
 
 /****************************************
-    CARDS CON CONTENIDO INFORMATIVO
+    CARDS PARA SKILLS O CARACTERISTICAS
+****************************************/
+
+.card-skills-row {
+  display: grid;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  column-gap: 2.5rem;
+  row-gap: 2.5rem;
+}
+
+.card-skills-row .card-skills {
+  padding: 2rem;
+  border-radius: 0.5rem;
+  background-color: rgba(255, 255, 255, 1);
+  color: #000;
+  text-align: center;
+  transition: all 0.5s;
+}
+
+.card-skills-container .card-skills-row:nth-child(odd) {
+  grid-template-columns: 1fr 1fr;
+  padding-left: 10rem;
+  padding-right: 10rem;
+}
+
+.card-skills-container .card-skills-row:nth-child(even) {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+/****************************************
+    CARDS GLOBALES REUTILIZABLES
 ****************************************/
 
 .cards-container {

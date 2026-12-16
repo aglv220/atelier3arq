@@ -196,6 +196,21 @@
     text-transform: uppercase;
   }
 
+  /* CARDS PARA SKILLS O CARACTERISTICAS */
+
+  .card-skills-row {
+    padding-top: 1.1rem;
+    padding-bottom: 1.1rem;
+    column-gap: 2rem;
+    row-gap: 2rem;
+  }
+
+  .card-skills-container .card-skills-row {
+    grid-template-columns: 1fr !important;
+    padding-left: 0rem !important;
+    padding-right: 0rem !important;
+  }
+
   /* CARDS PARA MOSTRAR SERVICIOS DE LA EMPRESA */
 
   .services-info-template {
