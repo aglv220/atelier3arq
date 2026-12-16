@@ -9,7 +9,7 @@
 .welcome-section {
   background:
     linear-gradient(rgba(45, 45, 45, 0.5)),
-    url("../../../../media/wallpapers/home-page/00-hero-home-templo-principal-iump.jpg");
+    url("../../../../media/wallpapers/pages/home-page/00-hero-home-templo-principal-iump.jpg");
   background-size: cover;
   background-position: center;
   min-height: 600px;
@@ -80,7 +80,7 @@
 .workresume-section {
   background:
     linear-gradient(rgba(45, 45, 45, 0.98)),
-    url("../../../../media/wallpapers/patron-cuadricula-demo.jpg");
+    url("../../../../media/wallpapers/patterns/cuadricula-negra-50x50.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -336,7 +336,7 @@
 .testimonials-section {
   background:
     linear-gradient(rgba(45, 45, 45, 0.97)),
-    url("../../../../media/wallpapers/patterns/patron-cuadricula-demo.jpg");
+    url("../../../../media/wallpapers/patterns/cuadricula-negra-50x50.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -390,8 +390,8 @@
 /**===|| SECCIÓN # 7 : CLIENTES ||===**/
 
 .clients-section .clients-slider img {
-  content: url("../../../../media/images/cliente-demo.jpg");
-  max-width: 100%;
+  content: url("../../../../media/logos/demos/logo-company-demo-1.png");
+  max-width: 80%;
 }
 
 .tns-controls [aria-controls] {
@@ -403,14 +403,4 @@
 .tns-controls [aria-controls]:hover {
   background: #000000;
   color: #fff;
-}
-
-/**===|| SECCIÓN # 8 : CONTACTO ||===**/
-
-.contact-section {
-  background:
-    linear-gradient(rgba(45, 45, 45, 0.97)),
-    url("../../../../media/wallpapers/patterns/cuadricula-negra-50x50.jpg");
-  background-size: cover;
-  background-position: center;
 }

@@ -9,23 +9,6 @@
   =====COMPONENTES GLOBALES - ESTILOS=====
   ****************************************/
 
-  /* SECCIONES CUSTOMIZADAS */
-
-  .custom-section.contact-block {
-    padding-top: 2rem;
-    padding-left: 12rem;
-    padding-right: 12rem;
-    padding-bottom: 2rem;
-  }
-
-  .custom-section.contact-block .section-title {
-    font-size: 1.3rem;
-  }
-
-  .custom-section.contact-block .section-main-message {
-    font-size: 0.9rem;
-  }
-
   /* SECTION BACKGROUND */
 
   .section-background-image {
@@ -44,6 +27,10 @@
 
   .cards-container {
     gap: 0px 1rem !important;
+  }
+
+  .services-info-template .card-services {
+    grid-template-columns: 1fr 1fr !important;
   }
 
   .cards-container.padding-sides-10 {
@@ -117,17 +104,17 @@
     margin-bottom: 3rem;
   }
 
-  /******************************************
-          SECCION # 8 - CONTACTO - ESTILOS
-  ******************************************/
+  /***********************************************
+  ========FOOTER - PIE DE PAGINA - ESTILOS=======
+  ***********************************************/
+
+  /* CONTACT FOOTER BLOCK */
 
   .contact-section .section-title {
     font-size: 1.5rem;
   }
 
-  /***********************************************
-  ========FOOTER - PIE DE PAGINA - ESTILOS=======
-  ***********************************************/
+  /* FOOTER MAIN BLOCKS */
 
   .footer-block .footer-logo-company img {
     max-width: 75%;

@@ -93,7 +93,7 @@
 
   .custom-section .section-title {
     font-size: 1.4rem;
-  }  
+  }
 
   /* SECTION BACKGROUND */
 
@@ -115,6 +115,12 @@
     gap: 0px 1rem !important;
   }
 
+  /* CARDS PARA MOSTRAR SERVICIOS DE LA EMPRESA */
+
+  .services-info-template .card-services {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
   .cards-container.padding-sides-10 {
     padding-left: 6rem;
     padding-right: 6rem;
@@ -122,16 +128,6 @@
 
   .card-item {
     height: 220px !important;
-  }
-
-  /* SECCION DE CONTACTO */
-
-  .custom-section.contact-block .section-title {
-    font-size: 1rem;
-  }
-
-  .custom-section.contact-block .section-main-message {
-    font-size: 0.7rem;
   }
 
   /***********************************************
@@ -279,22 +275,32 @@
     color: #000;
   }
 
-  /******************************************
-          SECCION # 8 - CONTACTO - ESTILOS
-  ******************************************/
+  /***********************************************
+  ========FOOTER - PIE DE PAGINA - ESTILOS=======
+  ***********************************************/
+
+  /* CONTACT FOOTER BLOCK */
 
   .contact-section {
-    padding-top: 3rem !important;
-    padding-bottom: 3rem !important;
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 0rem !important;
+    padding-right: 0rem !important;
+  }
+
+  .contact-section .contact-details {
+    padding-left: 1rem !important;
+  }
+
+  .contact-section .contact-button {
+    padding-right: 0rem !important;
   }
 
   .contact-section .section-title {
     font-size: 1rem;
   }
 
-  /***********************************************
-  ========FOOTER - PIE DE PAGINA - ESTILOS=======
-  ***********************************************/
+  /* FOOTER MAIN BLOCKS */
 
   footer .footer-blocks-section {
     padding: 3rem 2rem 1rem 2rem;

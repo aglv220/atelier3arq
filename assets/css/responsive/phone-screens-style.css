@@ -150,12 +150,18 @@
     display: none;
   }
 
-  .custom-section.contact-block .section-title {
-    font-size: 1.2rem;
+  /* SECTION BACKGROUND */
+
+  .section-background-image {
+    margin-top: 0rem;
+    min-height: 700px !important;
   }
 
-  .custom-section.contact-block .section-main-message {
-    font-size: 0.9rem;
+  .section-background-text {
+    padding-top: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 2rem;
   }
 
   /* CARDS ITEMS */
@@ -190,29 +196,33 @@
     text-transform: uppercase;
   }
 
-  /* SECTION BACKGROUND */
+  /* CARDS PARA MOSTRAR SERVICIOS DE LA EMPRESA */
 
-  .section-background-image {
-    margin-top: 0rem;
-    min-height: 700px !important;
-  }
-
-  .section-background-text {
-    padding-top: 1rem;
-    padding-left: 1rem;
-    padding-right: 1rem;
+  .services-info-template {
     padding-bottom: 2rem;
   }
 
-  /* CONTACT SECTION */
-
-  .contact-container.container-flex-row {
-    flex-direction: column;
-    gap: 2rem;
+  .card-services {
+    grid-template-areas: "row-1" "row-2" !important;
+    grid-template-rows: 1fr !important;
+    grid-template-columns: auto !important;
   }
 
-  .contact-container.container-flex-row.align-items-center {
-    align-items: flex-start;
+  .services-info-template .card-services .card-service-photo {
+    grid-area: row-1 !important;
+  }
+
+  .services-info-template .card-services .card-service-description {
+    grid-area: row-2 !important;
+    text-align: left !important;
+  }
+
+  .card-service-photo {
+    height: 200px;
+  }
+
+  .card-service-button {
+    padding-top: 4rem;
   }
 
   /***********************************************
@@ -538,30 +548,48 @@
     color: #000;
   }
 
-  /******************************************
-          SECCION # 8 - CONTACTO - ESTILOS
-  ******************************************/
+  /***********************************************
+  ========FOOTER - PIE DE PAGINA - ESTILOS=======
+  ***********************************************/
 
-  .contact-section .container-flex-row {
+  /* CONTACT FOOTER BLOCK */
+
+  .contact-section {
+    padding-top: 1.5rem !important;
+    padding-bottom: 3rem !important;
+    padding-left: 0rem !important;
+    padding-right: 0rem !important;
+  }
+
+  .contact-section .contact-details {
+    padding-left: 1rem !important;
+    padding-right: 2rem !important;
+  }
+
+  .contact-section .contact-button {
+    padding-right: 0rem !important;
+    padding-left: 1.2rem !important;
+  }
+
+  .contact-section.container-flex-row {
     flex-direction: column;
+    grid-template-columns: 1fr;
     gap: 2rem;
+  }
+
+  .contact-section.container-flex-row.align-items-center {
+    align-items: flex-start;
   }
 
   .contact-section .section-title {
     font-size: 1.25rem;
   }
 
-  .contact-section .container-flex-row.align-items-center {
-    align-items: flex-start;
-  }
-
   .contact-container {
     padding-bottom: 3rem;
   }
 
-  /***********************************************
-  ========FOOTER - PIE DE PAGINA - ESTILOS=======
-  ***********************************************/
+  /* FOOTER MAIN BLOCKS */
 
   footer {
     border-top: 0.5rem solid #2d2d2d;

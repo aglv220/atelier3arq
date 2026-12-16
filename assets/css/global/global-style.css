@@ -443,6 +443,42 @@ a.toggle-submenu-parent:focus {
 =========FOOTER BLOCKS - ESTILOS=========
 ****************************************/
 
+/* CONTACT FOOTER BLOCK */
+
+.contact-section {
+  padding-top: 0.5rem;
+  padding-left: 0rem;
+  padding-right: 0rem;
+  padding-bottom: 1rem;
+}
+
+.contact-section .contact-details {
+  padding-left: 12rem !important;
+}
+
+.contact-section .contact-button {
+  padding-right: 12rem !important;
+}
+
+.contact-section .container-flex-row {
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-section .section-title {
+  font-size: 1.25rem;
+}
+
+.contact-section .container-flex-row.align-items-center {
+  align-items: flex-start;
+}
+
+.contact-container {
+  padding-bottom: 3rem;
+}
+
+/* FOOTER MAIN BLOCKS */
+
 footer .footer-blocks-section {
   padding-top: 5rem;
   padding-left: 12rem;

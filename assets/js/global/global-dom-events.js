@@ -12,7 +12,6 @@ $(document).ready(function () {
   /**** FUNCIÓN QUE LLAMA TODAS LAS FUNCIONES REQUERIDAS DURANTE LA CARGA DE LA WEB ****/
 
   function load_startup_functions() {
-
     // INICIAR PRELOAD [SPINNER DE CARGA] DE LA WEB
     init_preload_spinner(preload_spinner_container_element, false);
   }
@@ -91,11 +90,11 @@ $(document).ready(function () {
 
   // EVENTO: CLICK A BOTON - PARENT TOOGLE ITEM PARA ABRIR SUBMENU DE MENU RESPONSIVO
 
-  $(CLASS_responsive_togicn_parentsm).on("click", function () {
+  /*$(CLASS_responsive_togicn_parentsm).on("click", function () {
     var parent_tooglesm_elem = $(this);
     var tooglesm_elem = parent_tooglesm_elem.next();
     var submenu_list = tooglesm_elem.next();
 
     toggle_responsive_submenu(submenu_list);
-  });
+  });*/
 });

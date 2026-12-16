@@ -61,21 +61,23 @@
     font-size: 1.2rem;
   }
 
-  /* SECCION DE CONTACTO */
+  /* CARDS PARA MOSTRAR SERVICIOS DE LA EMPRESA */
 
-  .custom-section.contact-block {
-    padding-top: 2rem;
-    padding-left: 30rem;
-    padding-right: 30rem;
-    padding-bottom: 2rem;
+  .card-services {
+    padding-bottom: 5rem;
+    column-gap: 2.5rem;
   }
 
-  .custom-section.contact-block .section-title {
-    font-size: 1.8rem;
+  .card-service-photo {
+    height: 600px;
   }
 
-  .custom-section.contact-block .section-main-message {
-    font-size: 1.4rem;
+  .card-service-button {
+    padding-top: 5rem;
+  }
+
+  .card-service-button a {
+    font-size: 1.2rem !important;
   }
 
   /********** ESTILOS GLOBALES **********/
@@ -347,22 +349,32 @@
     color: #000;
   }
 
-  /******************************************
-          SECCION # 8 - CONTACTO - ESTILOS
-  ******************************************/
+  /***********************************************
+  ========FOOTER - PIE DE PAGINA - ESTILOS=======
+  ***********************************************/
+
+  /* CONTACT FOOTER BLOCK */
 
   .contact-section {
     padding-top: 2.5rem !important;
     padding-bottom: 2.5rem !important;
+    padding-left: 0rem !important;
+    padding-right: 0rem !important;
+  }
+
+  .contact-section .contact-details {
+    padding-left: 30rem !important;
+  }
+
+  .contact-section .contact-button {
+    padding-right: 30rem !important;
   }
 
   .contact-section .section-title {
     font-size: 2.5rem;
   }
 
-  /***********************************************
-  ========FOOTER - PIE DE PAGINA - ESTILOS=======
-  ***********************************************/
+  /* FOOTER MAIN BLOCKS */
 
   footer {
     border-top: 0.5rem solid #2d2d2d;
