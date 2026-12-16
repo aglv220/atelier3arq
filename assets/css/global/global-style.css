@@ -144,6 +144,7 @@ a.top-menu-link:focus {
   outline-offset: 0px;
   outline: none;
 }
+
 /*
 .navigation-top-submenu:has(a.toggle-submenu-parent:focus) {
   border: 0.15rem solid #294df3;

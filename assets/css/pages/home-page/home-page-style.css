@@ -30,6 +30,10 @@
 
 /**===|| SECCIÓN # 2 : ACERCA DE NOSOTROS ||===**/
 
+.about-section {
+  padding-bottom: 7rem !important;
+}
+
 .about-ourteam-button {
   margin-top: 3rem;
 }
@@ -43,18 +47,24 @@
   max-width: 20%;
   border-radius: 0.5rem;
   box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.2);
-  /* filter: grayscale(100%); */
+  filter: grayscale(100%);
   transition: all 0.5s;
 }
 
 .group-images-presentation .image-presentation-container img:hover {
-  /* filter: grayscale(0%); */
-  transform: translateX(-2vh);
+  filter: grayscale(0%);
+  transform: translateX(-1vh);
+  box-shadow: 0px 0px 4px 1px rgb(255 130 0 / 80%);
 }
 
 .group-images-presentation .image-presentation-container:first-child img:hover {
-  transform: translateX(-2vh);
+  transform: translateX(-1vh);
   z-index: 2;
+}
+
+.group-images-presentation:has(.image-presentation-container:first-child img:hover) .image-presentation-container:last-child img,
+.group-images-presentation:has(.image-presentation-container:last-child img:hover) .image-presentation-container:first-child img {
+  filter: blur(2px) grayscale(100%);
 }
 
 .group-images-presentation .image-presentation-container:last-child img:hover {
@@ -83,6 +93,7 @@
     url("../../../../media/wallpapers/patterns/cuadricula-negra-50x50.jpg");
   background-size: cover;
   background-position: center;
+  padding-top: 0.1rem !important;
 }
 
 .workresume-section .section-container {
@@ -135,25 +146,13 @@
   grid-template-columns: 40% 60%;
 }
 
-.services-rows-container
-  .services-row:nth-child(odd)
-  .container-service-image:last-child
-  .service-image-description,
-.services-rows-container
-  .services-row:nth-child(even)
-  .container-service-image:first-child
-  .service-image-description {
+.services-rows-container .services-row:nth-child(odd) .container-service-image:last-child .service-image-description,
+.services-rows-container .services-row:nth-child(even) .container-service-image:first-child .service-image-description {
   height: 88%;
 }
 
-.services-rows-container
-  .services-row:nth-child(odd)
-  .container-service-image:first-child
-  .service-image-description,
-.services-rows-container
-  .services-row:nth-child(even)
-  .container-service-image:last-child
-  .service-image-description {
+.services-rows-container .services-row:nth-child(odd) .container-service-image:first-child .service-image-description,
+.services-rows-container .services-row:nth-child(even) .container-service-image:last-child .service-image-description {
   height: 87.2%;
 }
 
@@ -263,18 +262,14 @@
   transition: all 0.5s;
 }
 
-.proyects-rows-container
-  .proyects-row.column-template
-  .container-proyect-image {
+.proyects-rows-container .proyects-row.column-template .container-proyect-image {
   width: 100%;
   height: 190px;
   position: relative;
   cursor: pointer;
 }
 
-.proyects-rows-container
-  .proyects-row.column-template
-  .proyect-image-description {
+.proyects-rows-container .proyects-row.column-template .proyect-image-description {
   background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(255 255 255 / 10%) 100%);
   color: #fff;
   text-shadow: 1px 2px 0px #000000;
@@ -288,9 +283,7 @@
   transition: all 0.5s;
 }
 
-.proyects-rows-container
-  .proyects-row.column-template
-  .container-proyect-image:last-child {
+.proyects-rows-container .proyects-row.column-template .container-proyect-image:last-child {
   margin-top: 0.7rem;
 }
 
