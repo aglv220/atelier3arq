@@ -87,7 +87,7 @@ if (clients_carousel.length != 0) {
       },
       350: {
         edgePadding: 5,
-        gutter: 50,
+        gutter: 0,
         items: 2,
       },
     },

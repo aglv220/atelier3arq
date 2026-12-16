@@ -243,18 +243,29 @@
     padding-bottom: 11rem !important;
   }
 
-  .services-images.row-type-2.mt-1 {
+  .services-rows-container .services-row:nth-child(even) {
     margin-top: 1.4rem;
   }
 
-  .services-images.row-type-1 div:first-child .service-image-description,
-  .services-images.row-type-2 div:last-child .service-image-description {
-    width: 95.6%;
+  .services-rows-container
+    .services-row:nth-child(odd)
+    .container-service-image:last-child
+    .service-image-description,
+  .services-rows-container
+    .services-row:nth-child(even)
+    .container-service-image:first-child
+    .service-image-description {
     height: 92.3%;
   }
 
-  .services-images.row-type-1 div:last-child .service-image-description,
-  .services-images.row-type-2 div:first-child .service-image-description {
+  .services-rows-container
+    .services-row:nth-child(odd)
+    .container-service-image:first-child
+    .service-image-description,
+  .services-rows-container
+    .services-row:nth-child(even)
+    .container-service-image:last-child
+    .service-image-description {
     height: 92.3%;
   }
 
@@ -286,38 +297,48 @@
     height: 600px;
   }
 
-  .container-proyect-image-column {
+  .proyects-rows-container
+    .proyects-row.column-template
+    .container-proyect-image {
     height: 291px;
   }
 
-  .proyects-images.column-type-1 {
+  .proyects-rows-container .proyects-row.column-template {
     gap: 0rem 0rem;
     padding: 0;
   }
 
   .proyect-image-description {
     width: 92%;
+    height: 94.8%;
   }
 
-  .proyect-image-column-description {
+  .proyects-rows-container
+    .proyects-row.column-template
+    .proyect-image-description {
     width: 93.6%;
   }
 
-  .proyect-image-description .item-subtitle,
-  .proyect-image-column-description .item-subtitle {
+  .proyect-image-description .item-subtitle {
     font-size: 1.25rem;
     margin-inline-start: 2rem;
   }
 
-  .proyects-images.row-type-1 .proyect-image-description {
+  .proyects-rows-container
+    .proyects-row.column-template
+    .proyect-image-description {
     height: 94.5%;
   }
 
-  .proyects-images.column-type-1 .proyect-image-column-description {
+  .proyects-rows-container
+    .proyects-row.column-template
+    .proyect-image-description {
     height: 89.1%;
   }
 
-  .proyects-images.column-type-1 .container-proyect-image-column:last-child {
+  .proyects-rows-container
+    .proyects-row.column-template
+    .container-proyect-image:last-child {
     margin-top: 0.5rem;
   }
 

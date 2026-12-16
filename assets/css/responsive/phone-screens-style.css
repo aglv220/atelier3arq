@@ -349,21 +349,29 @@
     margin-top: 0rem;
   }
 
-  .services-images.mt-1 {
-    margin-top: 1rem;
-  }
-
-  .services-images.row-type-1,
-  .services-images.row-type-2 {
-    display: grid;
+  .services-rows-container .services-row {
     grid-template-columns: 1fr;
     gap: 1.5rem;
     justify-content: inherit;
     align-items: inherit;
+    text-align: left;
   }
 
-  .services-images div {
-    text-align: left;
+  .services-rows-container .services-row:nth-child(odd) {
+    grid-template-columns: auto;
+  }
+
+  .services-rows-container .services-row:nth-child(even) {
+    grid-template-columns: auto;
+  }
+
+  .services-rows-container .services-row img {
+    border-top-right-radius: 0.55rem;
+    border-top-left-radius: 0.55rem;
+    border-bottom-right-radius: 0rem;
+    border-bottom-left-radius: 0rem;
+    position: inherit;
+    width: 100% !important;
   }
 
   .container-service-image {
@@ -374,15 +382,6 @@
     border-bottom-right-radius: 0.55rem;
     box-shadow: 0px 3px 0px 0px rgba(45, 45, 45, 0.1);
     height: auto;
-  }
-
-  .services-images img {
-    border-top-right-radius: 0.55rem;
-    border-top-left-radius: 0.55rem;
-    border-bottom-right-radius: 0rem;
-    border-bottom-left-radius: 0rem;
-    position: inherit;
-    width: 100% !important;
   }
 
   .container-service-image:hover img {
@@ -456,7 +455,7 @@
     display: block;
   }
 
-  .proyects-images.row-type-1 {
+  .proyects-rows-container {
     display: none;
   }
 
@@ -558,6 +557,10 @@
   /******************************************
           SECCION # 7 - CLIENTES - ESTILOS
   ******************************************/
+
+  .clients-section {
+    padding: 1rem 1rem 3rem 1rem !important;
+  }
 
   .clients-details .section-subtitle.text-primary {
     color: #000;
